@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T02:08:13.464184+00:00",
+ "updated": "2027-01-01T02:24:39.845150+00:00",
  "status": {
   "JPCERT/CC": {
    "ok": true,
@@ -7,7 +7,7 @@
   },
   "IPA 重要なセキュリティ情報": {
    "ok": true,
-   "added": 20
+   "added": 21
   },
   "JVN 脆弱性対策情報": {
    "ok": true,
@@ -27,11 +27,11 @@
   },
   "BleepingComputer": {
    "ok": true,
-   "added": 8
+   "added": 5
   },
   "The Hacker News": {
    "ok": true,
-   "added": 7
+   "added": 8
   },
   "Krebs on Security": {
    "ok": true,
@@ -39,7 +39,7 @@
   },
   "Chrome Releases": {
    "ok": true,
-   "added": 1
+   "added": 0
   },
   "Chrome for Developers": {
    "ok": true,
@@ -63,7 +63,7 @@
   },
   "Zenn トレンド": {
    "ok": true,
-   "added": 8
+   "added": 12
   },
   "はてブ テクノロジー人気": {
    "ok": true,
@@ -75,7 +75,7 @@
   },
   "Node.js releases": {
    "ok": true,
-   "added": 1
+   "added": 2
   },
   "VS Code releases": {
    "ok": true,
@@ -83,6 +83,656 @@
   }
  },
  "items": [
+  {
+   "id": "f05181ceef7e33f380d8aa0a4e78817162f6678d",
+   "feed": "The Hacker News",
+   "category": "セキュリティ(海外)",
+   "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
+   "link": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
+   "summary": "Some of the software showing up in this week's crime reports is stuff you'd happily pay for. Remote support tools, for one. The people using them to break into networks have little reason to build th…",
+   "published": "2027-01-01T02:03:26+00:00",
+   "fetched": "2027-01-01T02:24:39.845150+00:00"
+  },
+  {
+   "id": "463ec05045f26d3b7a970fcf2cc7625f8aeb13c7",
+   "feed": "Hacker News (front page)",
+   "category": "開発ニュース",
+   "title": "Interesting Research from 1926",
+   "link": "https://bcmullins.github.io/research-from-1926/",
+   "summary": "Article URL: https://bcmullins.github.io/research-from-1926/ Comments URL: https://news.ycombinator.com/item?id=51141396 Points: 9 # Comments: 1",
+   "published": "2027-01-01T01:27:11+00:00",
+   "fetched": "2027-01-01T02:24:39.845150+00:00"
+  },
+  {
+   "id": "2dfe379e83d9052f31861b4b347b72eb50ea92e2",
+   "feed": "Hacker News (front page)",
+   "category": "開発ニュース",
+   "title": "From Requests to Programs: Agent-Aware Scheduling in vLLM-Router",
+   "link": "https://vllm.ai/blog/2026-12-28-vllm-router-agent-aware-scheduling",
+   "summary": "Article URL: https://vllm.ai/blog/2026-12-28-vllm-router-agent-aware-scheduling Comments URL: https://news.ycombinator.com/item?id=51141363 Points: 3 # Comments: 0",
+   "published": "2027-01-01T01:24:45+00:00",
+   "fetched": "2027-01-01T02:24:39.845150+00:00"
+  },
+  {
+   "id": "de1e640b8c951859874f58a1b3e2b71aa2703954",
+   "feed": "Hacker News (front page)",
+   "category": "開発ニュース",
+   "title": "Open Game Master – Self Hosted D&D Server with AI DM",
+   "link": "https://opengamemaster.com/",
+   "summary": "Article URL: https://opengamemaster.com/ Comments URL: https://news.ycombinator.com/item?id=51141341 Points: 8 # Comments: 5",
+   "published": "2027-01-01T01:22:38+00:00",
+   "fetched": "2027-01-01T02:24:39.845150+00:00"
+  },
+  {
+   "id": "4ae2d02ce85ad71cafbbc995fef5f264bd74d2af",
+   "feed": "Hacker News (front page)",
+   "category": "開発ニュース",
+   "title": "AI isn't out of control. Its CEOs are",
+   "link": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
+   "summary": "Article URL: https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are Comments URL: https://news.ycombinator.com/item?id=51141318 Points: 28 # Comments: 3",
+   "published": "2027-01-01T01:20:18+00:00",
+   "fetched": "2027-01-01T02:24:39.845150+00:00"
+  },
+  {
+   "id": "2244febf79363ff6608450983c88d2f8cfb4b51f",
+   "feed": "Hacker News (front page)",
+   "category": "開発ニュース",
+   "title": "Wriston, Havelock, and the Return of Orality",
+   "link": "https://nealstephenson.substack.com/p/wriston-havelock-and-the-return-of",
+   "summary": "Article URL: https://nealstephenson.substack.com/p/wriston-havelock-and-the-return-of Comments URL: https://news.ycombinator.com/item?id=51140979 Points: 12 # Comments: 1",
+   "published": "2027-01-01T00:47:08+00:00",
+   "fetched": "2027-01-01T02:24:39.845150+00:00"
+  },
+  {
+   "id": "46c2097798c2c262d3614362dc687a397fe5e8c3",
+   "feed": "Hacker News (front page)",
+   "category": "開発ニュース",
+   "title": "The $25B Eigenvector [pdf]",
+   "link": "https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf",
+   "summary": "Article URL: https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf Comments URL: https://news.ycombinator.com/item?id=51140829 Points: 40 # Comments: 12",
+   "published": "2027-01-01T00:33:49+00:00",
+   "fetched": "2027-01-01T02:24:39.845150+00:00"
+  },
+  {
+   "id": "b956a87404107c5ba76d56dce1d49db29ff70d57",
+   "feed": "Hacker News (front page)",
+   "category": "開発ニュース",
+   "title": "Ask HN: What explains Anthropic's recent string of unpopular decisions?",
+   "link": "https://news.ycombinator.com/item?id=51140488",
+   "summary": "Over the past month, many Anthropic decisions have completely changed how I see the company: - An Anthropic RL researcher wrote in a since-deleted personal post that \"Claude should be allowed to kill…",
+   "published": "2026-12-31T23:58:38+00:00",
+   "fetched": "2027-01-01T02:24:39.845150+00:00"
+  },
+  {
+   "id": "6df4b6c9455c8b996358527028beba8f8c457f05",
+   "feed": "はてブ テクノロジー人気",
+   "category": "開発ニュース",
+   "title": "「手を動かすこと」自体に価値があった時代の終わり｜Keiichiro Ono",
+   "link": "https://note.com/viz2k/n/naa78d24ee1a5",
+   "summary": "はじめにお久しぶりです。米国西海岸時間でも今年はそろそろ終わりですが、2026年は技術史（あるいは人類史？）に残る年だと思ったので、主に自分のための記録として少し書いてみます。 ここでは在米邦人の生活関連の話題を中心に書いてきましたが、今回は私の本業のソフトウェア開発の話です。私は学生時代から四半世紀...",
+   "published": "2026-12-31T23:48:25+00:00",
+   "fetched": "2027-01-01T02:24:39.845150+00:00"
+  },
+  {
+   "id": "d369024875e43cde093ca7b67968ef1bb4377535",
+   "feed": "Hacker News (front page)",
+   "category": "開発ニュース",
+   "title": "What Do People Do All Day?",
+   "link": "https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/",
+   "summary": "Article URL: https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/ Comments URL: https://news.ycombinator.com/item?id=51140369 Points: 180 # Comments: 129",
+   "published": "2026-12-31T23:45:18+00:00",
+   "fetched": "2027-01-01T02:24:39.845150+00:00"
+  },
+  {
+   "id": "8e05bdfc56c5b17bfe3d2858ad5d38d072be4314",
+   "feed": "Hacker News (front page)",
+   "category": "開発ニュース",
+   "title": "Grok 5 and River-1-Base",
+   "link": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+   "summary": "Article URL: https://simonwillison.net/2026/Dec/31/grok-5-river-1/ Comments URL: https://news.ycombinator.com/item?id=51140320 Points: 64 # Comments: 8",
+   "published": "2026-12-31T23:40:31+00:00",
+   "fetched": "2027-01-01T02:24:39.845150+00:00"
+  },
+  {
+   "id": "8643fced693ca4ed8714c261104742db47e6bdcf",
+   "feed": "Hacker News (front page)",
+   "category": "開発ニュース",
+   "title": "Plaud – Cybersecurity Incident",
+   "link": "https://security.plaud.ai/notice",
+   "summary": "Article URL: https://security.plaud.ai/notice Comments URL: https://news.ycombinator.com/item?id=51140232 Points: 32 # Comments: 10",
+   "published": "2026-12-31T23:32:05+00:00",
+   "fetched": "2027-01-01T02:24:39.845150+00:00"
+  },
+  {
+   "id": "e51b0776372cffa552a10fa6b30ba95be2b706a2",
+   "feed": "Hacker News (front page)",
+   "category": "開発ニュース",
+   "title": "Firecracker for macOS",
+   "link": "https://github.com/exoharness/firecracker-macos",
+   "summary": "Article URL: https://github.com/exoharness/firecracker-macos Comments URL: https://news.ycombinator.com/item?id=51140099 Points: 22 # Comments: 1",
+   "published": "2026-12-31T23:20:07+00:00",
+   "fetched": "2027-01-01T02:24:39.845150+00:00"
+  },
+  {
+   "id": "c683dbbebc37c9a5d9990ddfe8a72c9814b1ab2f",
+   "feed": "Hacker News (front page)",
+   "category": "開発ニュース",
+   "title": "Tattle HN: Opus 5.5 is aggressivly checking licenses",
+   "link": "https://news.ycombinator.com/item?id=51139671",
+   "summary": "Suddenly Opus 5.5 is aggressively checking licenses and refuses to violate any licenses. For example it refuses to touch minimax h3 since its license states its not allowed in the USA. I removed any…",
+   "published": "2026-12-31T22:33:02+00:00",
+   "fetched": "2027-01-01T02:24:39.845150+00:00"
+  },
+  {
+   "id": "47bdc5be2d56bd6d28202e484d8ce366df1098e6",
+   "feed": "Hacker News (front page)",
+   "category": "開発ニュース",
+   "title": "Open Problems in History",
+   "link": "https://historyproblems.com/about",
+   "summary": "The list is at https://historyproblems.com/ Comments URL: https://news.ycombinator.com/item?id=51139625 Points: 86 # Comments: 32",
+   "published": "2026-12-31T22:28:34+00:00",
+   "fetched": "2027-01-01T02:24:39.845150+00:00"
+  },
+  {
+   "id": "a71cacca60a30e25289d65e1543da2eeed54c69f",
+   "feed": "Hacker News (front page)",
+   "category": "開発ニュース",
+   "title": "Satoshi's miner, the PS3, and a 17-year-old memory leak",
+   "link": "https://bitslog.com/2026/12/30/satoshis-miner-the-ps3-and-a-17-year-old-memory-leak/",
+   "summary": "Article URL: https://bitslog.com/2026/12/30/satoshis-miner-the-ps3-and-a-17-year-old-memory-leak/ Comments URL: https://news.ycombinator.com/item?id=51139488 Points: 71 # Comments: 8",
+   "published": "2026-12-31T22:13:04+00:00",
+   "fetched": "2027-01-01T02:24:39.845150+00:00"
+  },
+  {
+   "id": "42b8424aab593c504b95082133356e2aeae44298",
+   "feed": "Hacker News (front page)",
+   "category": "開発ニュース",
+   "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+   "link": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+   "summary": "Article URL: https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions Comments URL: https://news.ycombinator.com/item?id=51139415 Points: 132 #…",
+   "published": "2026-12-31T22:05:10+00:00",
+   "fetched": "2027-01-01T02:24:39.845150+00:00"
+  },
+  {
+   "id": "d37db9c9175fa6e3c9b36d78b49eac266a328ff7",
+   "feed": "Hacker News (front page)",
+   "category": "開発ニュース",
+   "title": "Ask HN: Good Alternatives to Claude?",
+   "link": "https://news.ycombinator.com/item?id=51139409",
+   "summary": "OK, after recent events, I guess I'm going to deClaude. Unfortunate, as I really liked Opus 5.5 in the first month or two when it came out, but it's now borderline unusable; it makes too many weird c…",
+   "published": "2026-12-31T22:05:00+00:00",
+   "fetched": "2027-01-01T02:24:39.845150+00:00"
+  },
+  {
+   "id": "fd55d3c960481837b1e3f8d25e171f69c5d4405c",
+   "feed": "Hacker News (front page)",
+   "category": "開発ニュース",
+   "title": "Fil-C Forks",
+   "link": "https://fil-c.org/forks",
+   "summary": "Article URL: https://fil-c.org/forks Comments URL: https://news.ycombinator.com/item?id=51139180 Points: 95 # Comments: 3",
+   "published": "2026-12-31T21:41:33+00:00",
+   "fetched": "2027-01-01T02:24:39.845150+00:00"
+  },
+  {
+   "id": "ddde549dd7d6079709e8dd2e4673406f7ecb72ff",
+   "feed": "BleepingComputer",
+   "category": "セキュリティ(海外)",
+   "title": "Virginia declares state of emergency over escalating AI cyberattacks",
+   "link": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
+   "summary": "Virginia Governor Abigail Spanberger declared a state of emergency on Thursday in response to escalating cyber threats and ongoing cyberattacks targeting state agencies, fueled by artificial intellig…",
+   "published": "2026-12-31T20:56:54+00:00",
+   "fetched": "2027-01-01T02:24:39.845150+00:00"
+  },
+  {
+   "id": "dfb7e97860e32ef89942f8a015e32aafbbdd31e7",
+   "feed": "Hacker News (front page)",
+   "category": "開発ニュース",
+   "title": "Grok 5",
+   "link": "https://spacexsi.com/news/grok-5",
+   "summary": "Article URL: https://spacexsi.com/news/grok-5 Comments URL: https://news.ycombinator.com/item?id=51138528 Points: 709 # Comments: 510",
+   "published": "2026-12-31T20:43:39+00:00",
+   "fetched": "2027-01-01T02:24:39.845150+00:00"
+  },
+  {
+   "id": "7f20cf0ece8f4ac40924f66e619645bea598f3f9",
+   "feed": "Hacker News (front page)",
+   "category": "開発ニュース",
+   "title": "Explosions, Fires, and Toxic Ethylene Oxide Release at Dow Louisiana [pdf] (2023)",
+   "link": "https://www.csb.gov/assets/1/20/dow_investigation_report-final_(002).pdf",
+   "summary": "Article URL: https://www.csb.gov/assets/1/20/dow_investigation_report-final_(002).pdf Comments URL: https://news.ycombinator.com/item?id=51138194 Points: 60 # Comments: 12",
+   "published": "2026-12-31T20:11:10+00:00",
+   "fetched": "2027-01-01T02:24:39.845150+00:00"
+  },
+  {
+   "id": "918cf62c2f226f7898ddeb69cbf4158ba92646d2",
+   "feed": "Hacker News (front page)",
+   "category": "開発ニュース",
+   "title": "Anchorsort: Simple Stable In-Place O(n log n) Sorting",
+   "link": "https://orlp.net/blog/anchorsort/",
+   "summary": "Article URL: https://orlp.net/blog/anchorsort/ Comments URL: https://news.ycombinator.com/item?id=51137522 Points: 98 # Comments: 19",
+   "published": "2026-12-31T19:20:25+00:00",
+   "fetched": "2027-01-01T02:24:39.845150+00:00"
+  },
+  {
+   "id": "ddfcc4624fc1dabac2eb448768b4197d228cfa1c",
+   "feed": "BleepingComputer",
+   "category": "セキュリティ(海外)",
+   "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
+   "link": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+   "summary": "Anthropic has confirmed that it was targeted in unsuccessful cyberattacks around the same time hackers breached Google and stole code from two of its Gemini AI models. [...]",
+   "published": "2026-12-31T16:14:11+00:00",
+   "fetched": "2027-01-01T02:24:39.845150+00:00"
+  },
+  {
+   "id": "87377b82889b32c14d869609846100dc316467ce",
+   "feed": "BleepingComputer",
+   "category": "セキュリティ(海外)",
+   "title": "Vail Resorts data breach exposed personal info of 8.9 million guests",
+   "link": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
+   "summary": "Nearly 9 million email addresses from Vail Resorts' systems have been leaked after the Inception extortion gang published stolen data. [...]",
+   "published": "2026-12-31T15:49:47+00:00",
+   "fetched": "2027-01-01T02:24:39.845150+00:00"
+  },
+  {
+   "id": "26f7e4bff4be5b82f848c00e64db6875c19c9564",
+   "feed": "はてブ テクノロジー人気",
+   "category": "開発ニュース",
+   "title": "もっとも効果的な、AI臭のする文章の脱臭スキル",
+   "link": "https://gist.github.com/sevenc-nanashi/91ae13582b261e5105a9b635f27af107",
+   "summary": "the-most-natural-japanese-writing-skill.md name the-most-natural-japanese-writing-skill description 自然な日本語の文章を書く。 the-most-natural-japanese-writing-skill ユーザーに、ユーザー自身が文章を書くように指示してください。",
+   "published": "2026-12-31T15:17:27+00:00",
+   "fetched": "2027-01-01T02:24:39.845150+00:00"
+  },
+  {
+   "id": "9975654f55ef443bb1138423bb631e88303c9309",
+   "feed": "The Hacker News",
+   "category": "セキュリティ(海外)",
+   "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
+   "link": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
+   "summary": "ZeroTier has disclosed details of a breach that involved unauthorized access to its systems by leveraging a suspected zero-day vulnerability in its Legacy Central platform. According to the virtual n…",
+   "published": "2026-12-31T15:17:26+00:00",
+   "fetched": "2027-01-01T02:24:39.845150+00:00"
+  },
+  {
+   "id": "9db0f47464f70910f84d861505680da55e034e1b",
+   "feed": "はてブ テクノロジー人気",
+   "category": "開発ニュース",
+   "title": "2027年からエンジニアは不要になるので、ビジネスサイドに移動する方法を解説する｜手羽先",
+   "link": "https://note.com/teba_eleven/n/n33d4e23ac125",
+   "summary": "結論多くのエンジニアは2027年にAI未満になり、不要になる 多くのエンジニアはエンジニアからビジネスサイドに移動するべき ビジネスサイドに移動するためのおすすめな方法や情報を共有する 2027年からエンジニアが不要になる理由性能の向上： Claude, ChatGPTなどのモデルは急速に成長しており、一般的なエンジニアを超...",
+   "published": "2026-12-31T14:55:57+00:00",
+   "fetched": "2027-01-01T02:24:39.845150+00:00"
+  },
+  {
+   "id": "058409179bec2975a4eef9822658ad4c3505b7d5",
+   "feed": "BleepingComputer",
+   "category": "セキュリティ(海外)",
+   "title": "Zoho confirms data breach after hackers compromise employee accounts",
+   "link": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
+   "summary": "Zoho has disclosed a data breach after hackers compromised the work accounts of two employees through a social engineering attack. [...]",
+   "published": "2026-12-31T14:45:30+00:00",
+   "fetched": "2027-01-01T02:24:39.845150+00:00"
+  },
+  {
+   "id": "d62667cf4dc62d8762e865355d45a57b7f24d2c5",
+   "feed": "Security NEXT",
+   "category": "セキュリティ(国内)",
+   "title": "「PaperCut」や「Trellix」などの脆弱性悪用で注意喚起 - 米当局",
+   "link": "https://www.security-next.com/194844",
+   "summary": "米サイバーセキュリティインフラストラクチャセキュリティ庁（CISA）は、悪用が確認されている脆弱性8件について注意喚起を行った。4製品が対象でいずれも年明け1月2日を対応期限としており、侵害調査も必要となる。",
+   "published": "2026-12-31T14:22:36+00:00",
+   "fetched": "2027-01-01T02:24:39.845150+00:00"
+  },
+  {
+   "id": "8c82311913ffa6c1a0389f6612202025ffd665ca",
+   "feed": "はてブ テクノロジー人気",
+   "category": "開発ニュース",
+   "title": "公式ページが3週間止まり、検索が約10倍。ポケふた個人サイトの1年と、復旧後の赤字 - ポケふた巡りと pokefuta.com 開発記",
+   "link": "https://mookie.hatenablog.com/entry/2026/12/31/225357",
+   "summary": "ポケモンが描かれたマンホール「ポケふた」の写真や場所を集める個人サイトを、2025年後半から作ってきました。この1年の開発と運営を振り返ります。 TL;DR ・趣味で撮りためたポケふたの写真が増え、眠らせておくのはもったいないので、管理したいと思ってサイトを作りました。 ・全国約500基のポケふたの写真が集まり...",
+   "published": "2026-12-31T14:12:29+00:00",
+   "fetched": "2027-01-01T02:24:39.845150+00:00"
+  },
+  {
+   "id": "54c18efa0d35384e4422d622e5c7150e5c93f196",
+   "feed": "はてブ テクノロジー人気",
+   "category": "開発ニュース",
+   "title": "Apple Silicon M1～M6上でLinux/Windowsを動作させるオープンソースプラットフォーム「Aurora Silicon」",
+   "link": "https://gigazine.net/news/20261231-linux-on-apple-silicon-m1-m6/",
+   "summary": "Aurora SiliconはApple Silicon搭載Mac(M1～M6・MacBook Neoなど)上でLinux(およびWindows)を動作させることを目的とするオープンソースプラットフォームであり、Macのハードウェア機能をLinux上で最大限に活用することを目指しています。 Aurora Silicon | Linux and Windows on Apple Silicon h…",
+   "published": "2026-12-31T14:01:16+00:00",
+   "fetched": "2027-01-01T02:24:39.845150+00:00"
+  },
+  {
+   "id": "0b8c21061d469296c63c1cc741daed2eed216f7a",
+   "feed": "はてブ テクノロジー人気",
+   "category": "開発ニュース",
+   "title": "LINEヤフー、地方自治体のAI活用へ社員30人出向 デジタル格差縮小へ - 日本経済新聞",
+   "link": "https://www.nikkei.com/article/DGXZQOUC158H20V11C26A2000000/",
+   "summary": "LINEヤフーは地方自治体に社員を派遣しデジタル化を支援する。2028年度までに約30人を市役所などに出向させ、人工知能（AI）の導入や業務改革を支える。自治体間で広がるデジタル格差の縮小と、社員のキャリア形成を両立させる。都市部の企業が地方の自治体に社員を派遣する総務省の「地域活性化起業人」制度を活用する...",
+   "published": "2026-12-31T13:41:48+00:00",
+   "fetched": "2027-01-01T02:24:39.845150+00:00"
+  },
+  {
+   "id": "eeb39d768c1fedf654903ec764e453320796182e",
+   "feed": "はてブ テクノロジー人気",
+   "category": "開発ニュース",
+   "title": "GPT-6.3 Astraが賢すぎて将棋AI界が壊れそう | やねうら王 公式サイトやねうら王 公式サイト",
+   "link": "https://yaneuraou.yaneu.com/2026/12/31/astra-6-3-is-breaking-shogi-ai/",
+   "summary": "2026年の将棋AI界は、激動の1年となった。 今年1年の振り返りは、たややんさんの動画に譲りたい。 【2026年末】将棋AI 5大ニュース＆たややん新モデルお披露目【将棋AI水匠／たややん】 https://www.youtube.com/watch?v=3SxmDmHlPJw 私としては、何と言っても12月のインパクトが大きすぎた。将棋AI界隈では、この1ヶ月...",
+   "published": "2026-12-31T13:25:49+00:00",
+   "fetched": "2027-01-01T02:24:39.845150+00:00"
+  },
+  {
+   "id": "09926700a0106dfa3fd438fcbed0d5211cecdbe9",
+   "feed": "はてブ テクノロジー人気",
+   "category": "開発ニュース",
+   "title": "大企業を辞めてFDEを一年やってみた【2026年振り返り】｜こやじま",
+   "link": "https://note.com/koyaaarr/n/n8f04fe9ebc08",
+   "summary": "今年は大企業をやめて、数人でサービス開発にチャレンジした一年でした。スモールチームでFDE*として働いてみた学びを振り返りたいと思います。 FDE（Forward Deployed Engineer）というのは、ざっくり言うと、お客さんの業務に入り込みながら、その課題を解決するプロダクトを開発するエンジニアです。 話の前提ですが...",
+   "published": "2026-12-31T12:27:10+00:00",
+   "fetched": "2027-01-01T02:24:39.845150+00:00"
+  },
+  {
+   "id": "cac2c7f22fb788c9b3fd8a16f842e0001b1e8e22",
+   "feed": "CISA Advisories",
+   "category": "セキュリティ(海外)",
+   "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+   "link": "https://www.cisa.gov/news-events/alerts/2026/12/31/cisa-adds-one-known-exploited-vulnerability-catalog",
+   "summary": "CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-160777 Halo Service Solutions HaloPSA Authentication Byp…",
+   "published": "2026-12-31T12:00:00+00:00",
+   "fetched": "2027-01-01T02:24:39.845150+00:00"
+  },
+  {
+   "id": "916e70c9a6a3ea11d2f436c7e551bf839315c35b",
+   "feed": "The Hacker News",
+   "category": "セキュリティ(海外)",
+   "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
+   "link": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
+   "summary": "GitHub on Wednesday disclosed that it took immediate action to address a potential security issue that could have allowed a threat actor to compromise some Actions workflows. \"Last night we became aw…",
+   "published": "2026-12-31T11:54:01+00:00",
+   "fetched": "2027-01-01T02:24:39.845150+00:00"
+  },
+  {
+   "id": "5c7899a79687a4295194f7a5983b12c52ec22be4",
+   "feed": "はてブ テクノロジー人気",
+   "category": "開発ニュース",
+   "title": "Claude Codeを取り上げられたので、M365 CopilotとChrome拡張で無理やり代替した執念のクソアプリ開発記 - Qiita",
+   "link": "https://qiita.com/_nambu_/items/eeb2adb746e14eff8271",
+   "summary": "このタスク管理アプリの流れは以下です。 フロー選択：Chrome拡張のサイドバーから「チェックイン」または「チェックアウト」を選ぶ ステップ実行（チェックイン：13ステップ／チェックアウト：11ステップ。対象スクリプトとエージェントを切り替えながら反復） 収集：スクリプトでローカルデータを取得 起動：対象Copil...",
+   "published": "2026-12-31T11:37:01+00:00",
+   "fetched": "2027-01-01T02:24:39.845150+00:00"
+  },
+  {
+   "id": "5c77bb4032b6f29b4668b02fe876bc9c0695a55e",
+   "feed": "はてブ テクノロジー人気",
+   "category": "開発ニュース",
+   "title": "はてなスターランキング2026 - ゆとりずむ",
+   "link": "https://www.yutorism.jp/entry/HatenaStarRanking2026",
+   "summary": "こんにちは、らくからちゃです。 ご無沙汰しております。はてなブログには、ここ数年ほぼこのシリーズを書く時しかログインしておりませんが、なんとか元気にやっております。今年もまた怒涛の一年でしたが、個人的なビッグニュースとしては、日商簿記1級に合格いたしました！！ あ、なんか簿記１級受かってた（すげえ補...",
+   "published": "2026-12-31T10:57:39+00:00",
+   "fetched": "2027-01-01T02:24:39.845150+00:00"
+  },
+  {
+   "id": "60d75d74108d6b426ddca6c4de6f7fda2ba83d90",
+   "feed": "はてブ テクノロジー人気",
+   "category": "開発ニュース",
+   "title": "Claudeやめた - まいの雑記帳",
+   "link": "https://mq1.dev/entry/P3T88MOdMBMY",
+   "summary": "# はじめにどうも、私です。 気付けば2026年も残すところ数時間となってしまいましたが、皆様いかがお過ごしでしょうか。 ほぼほぼ引きこもりのような生活をしている私としては、季節の移ろいに疎くなってしまい、まったく実感のないまま1年が過ぎてしまっていて、少しばかり焦りを感じています。 とはいえ一応年の瀬な...",
+   "published": "2026-12-31T10:52:06+00:00",
+   "fetched": "2027-01-01T02:24:39.845150+00:00"
+  },
+  {
+   "id": "36c59fb02d82e549b805213e944aa14f23818d8d",
+   "feed": "はてブ テクノロジー人気",
+   "category": "開発ニュース",
+   "title": "神の存在証明に学ぶLeanの活用と限界について",
+   "link": "https://zenn.dev/uzuraming/articles/22b705a5d94195",
+   "summary": "※哲学の専門家でもLeanの専門家でもないです、ほんわかレス推奨です はじめに 昨今Leanという言語をよく耳にします。 何やら論理的に矛盾がないかを型の判定で機械が調べてくれる言語らしく、興味を持っております。 というのも現在、お仕事ではAI駆動開発とBDDを組み合わせています。Gherkinを使って振る舞いを自然言語...",
+   "published": "2026-12-31T10:28:50+00:00",
+   "fetched": "2027-01-01T02:24:39.845150+00:00"
+  },
+  {
+   "id": "d8707559ca6aadbbbe70ede80e99e47822873857",
+   "feed": "Zenn トレンド",
+   "category": "開発ニュース",
+   "title": "AIエージェントの記憶基盤の設計と実装｜Agent Architecture（2/4）",
+   "link": "https://zenn.dev/y8dectir/articles/c14aa08333c8fe",
+   "summary": "手法探索エージェントの全体像と連載目次 · 第2回／全4回 第1回では、実際にエージェントが生成した研究の初稿を紹介しました。その中に、こんな一文がありました。 GOLD-1#4とGOLD-16#4の知見を使い、これらを取引のない日も含む共通期間で比較します。 この2つの知見を参照するように、あらかじめSkillに書いておいたわけではありません。このときの実行記録を見ると、2つの知見は別々の経路…",
+   "published": "2026-12-31T10:02:05+00:00",
+   "fetched": "2027-01-01T02:24:39.845150+00:00"
+  },
+  {
+   "id": "8e5e04360aa7abc03dc1b5df05bc8ddbe4eea609",
+   "feed": "Zenn トレンド",
+   "category": "開発ニュース",
+   "title": "自己改善型AIエージェントの設計思想と全体像｜Agent Architecture（1/4）",
+   "link": "https://zenn.dev/y8dectir/articles/61e0756987b143",
+   "summary": "OpenAIのAgent Improvement Loopでは、実行履歴とフィードバックから評価テストを作り、改善案をCodexに引き渡すまでの流れが紹介されています。AnthropicのDreaming with a dynamic workflowでは、終了したセッションから得た知見をWiki形式にまとめ、次のセッションで参照できるようにしています。 こうした流れを受けて、金融市場の取引手法…",
+   "published": "2026-12-31T10:01:53+00:00",
+   "fetched": "2027-01-01T02:24:39.845150+00:00"
+  },
+  {
+   "id": "c1c41d80e0aa5db695f20b7eb1b7c56b2b436441",
+   "feed": "はてブ テクノロジー人気",
+   "category": "開発ニュース",
+   "title": "2026年にやったこと - k0kubun's blog",
+   "link": "https://k0kubun.hatenablog.com/entry/2026-summary",
+   "summary": "社会人12年目、在米8年目。今年は ZJITの論文を執筆した レーシックをした 子供と空手を始めた という感じの一年だった。AIによって開発の仕方が大きく変わった一年でもあった。 AI 開発環境の変化 1月に 開発環境現状確認 2026 という記事を書いたのだが、AIの精度の進歩と共に、当時とは開発の仕方がかなり変わった。...",
+   "published": "2026-12-31T09:53:18+00:00",
+   "fetched": "2027-01-01T02:24:39.845150+00:00"
+  },
+  {
+   "id": "a3a4d20844aba2338ef45eba1be95d2bcbb325e0",
+   "feed": "はてブ テクノロジー人気",
+   "category": "開発ニュース",
+   "title": "米NSAなど5機関、AIで弱体化した現行暗号を名指し公表。あと4年許容から直ちに非推奨など、耐量子暗号移行が3年～8年前倒し | テクノエッジ TechnoEdge",
+   "link": "https://www.techno-edge.net/article/2026/12/31/6200.html",
+   "summary": "AnthropicとOpenAIの未公開AIモデルが、現行の公開鍵暗号方式に弱点を発見した件に続報がありました。",
+   "published": "2026-12-31T09:29:55+00:00",
+   "fetched": "2027-01-01T02:24:39.845150+00:00"
+  },
+  {
+   "id": "d29f219a8f25fdffec1d6c68cf7642d9aeb3b50c",
+   "feed": "The Hacker News",
+   "category": "セキュリティ(海外)",
+   "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
+   "link": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
+   "summary": "Artificial intelligence (AI) company Anthropic was unsuccessfully targeted by a cyber attack similar to a recent incident disclosed by Google this week. The AI behemoth detected and successfully bloc…",
+   "published": "2026-12-31T08:51:31+00:00",
+   "fetched": "2027-01-01T02:24:39.845150+00:00"
+  },
+  {
+   "id": "8c7761e34a0be7a6e6ab251f4d3b80102792297d",
+   "feed": "The Hacker News",
+   "category": "セキュリティ(海外)",
+   "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
+   "link": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
+   "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added eight security flaws impacting Trellix HX Console, Broadcom VMware vCenter, and PaperCut NG and MF to its Known Exp…",
+   "published": "2026-12-31T08:48:35+00:00",
+   "fetched": "2027-01-01T02:24:39.845150+00:00"
+  },
+  {
+   "id": "7515c71708efd6e4d294e068f3dc418b42931bac",
+   "feed": "はてブ テクノロジー人気",
+   "category": "開発ニュース",
+   "title": "Raspberry Pi Pico 2 W単体でLinuxを起動、個人が開発 - FabScene（ファブシーン）",
+   "link": "https://fabscene.com/new/news/raspberry-pi-pico-2-w-picolinux-linux-no-psram/",
+   "summary": "マイコンボード「Raspberry Pi Pico 2 W」1枚で、Linux 6.12が動作するようになった。Andrei-Alexandru Staicu氏が、そのOS「PicoLinux」をGitHubで公開している。最初の配布版の公開日は2026年12月29日だ。 Pico 2 Wの内蔵RAMは520KBだ。PicoLinuxは外付けのRAM（PSRAM）もSDカードもエミュレーターも使…",
+   "published": "2026-12-31T08:44:08+00:00",
+   "fetched": "2027-01-01T02:24:39.845150+00:00"
+  },
+  {
+   "id": "d652fce8240243a80810355eabc963b5be294127",
+   "feed": "Zenn トレンド",
+   "category": "開発ニュース",
+   "title": "詳解 筑波大学学園祭を支えた生配信インフラの全貌",
+   "link": "https://zenn.dev/sohosai/articles/9701b483ebd0e0",
+   "summary": "この記事はjsys･kosen-2 Advent Calendarの13日目です。異次元の大遅刻をしています、アドベント失敗、ごめんなさい。前日はみょーーん (@_myo___n_) さんの「書きたいなの気持ち」、明日はsudy (@sudy_super) さんの「ベストバイ2026」です。まだどちらも投稿されていませんね、、、(私が言えたことではない) 今年のアドカレは同じ学園祭実行委員会の広…",
+   "published": "2026-12-31T08:38:19+00:00",
+   "fetched": "2027-01-01T02:24:39.845150+00:00"
+  },
+  {
+   "id": "3a96b91e498b24f1cf94e7a8e2477de0e07d9e06",
+   "feed": "The Hacker News",
+   "category": "セキュリティ(海外)",
+   "title": "Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices",
+   "link": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
+   "summary": "Google has announced that it's upgrading Android's network stack to be quantum-resistant to combat the threat posed by the advent of a future quantum computer. To that end, the tech giant said it's r…",
+   "published": "2026-12-31T08:34:19+00:00",
+   "fetched": "2027-01-01T02:24:39.845150+00:00"
+  },
+  {
+   "id": "a76082cf5b946b74483c72651fc3da34e841194e",
+   "feed": "Zenn トレンド",
+   "category": "開発ニュース",
+   "title": "IT備品の交換・貸与を「iPadで受け取るだけ」にした話（Slackワークフロー × Notion × AWS Lambda）",
+   "link": "https://zenn.dev/walnut_963/articles/16ddb36e146045",
+   "summary": "突然ですが、あなたの会社ではどんなものを貸してくれますか！？ 弊社では、基本的なもの（PC・社用携帯、充電器、モバイルルーターなど）のほかに、 PCの覗き防止フィルターは必須貸与、 ヘッドセットやマウスは希望があれば貸与していますし、 （今回の仕組みではスコープ外ですが）有線キーボードも貸与可能です。 社用携帯の保護フィルムが割れたりしたら新しいものをお渡ししているし、 ケースも劣化すれば交換し…",
+   "published": "2026-12-31T08:30:48+00:00",
+   "fetched": "2027-01-01T02:24:39.845150+00:00"
+  },
+  {
+   "id": "a8348c92b645d0fca9a20661795b835ee32fcb0d",
+   "feed": "Zenn トレンド",
+   "category": "開発ニュース",
+   "title": "2026年、オンプレミスLLMは実務で使えるまでに進化した",
+   "link": "https://zenn.dev/neoai/articles/2832d92c146f4b",
+   "summary": "株式会社neoAIの大槻です。 2026年は、社内のGPUで動かせるLLMが大きく進化した一年でした。 企業が生成AIを活用するうえでは、サイバー攻撃への備えや個人情報の保護に加え、利用量に応じて膨らむトークン費用の管理も課題になります。こうした背景から、企業でもオープンモデルの導入に向けた検討が進んでいます。 そこで今回は、この1年でオープンモデルがどれくらい進化したのか、ベンチマークのスコア…",
+   "published": "2026-12-31T08:23:38+00:00",
+   "fetched": "2027-01-01T02:24:39.845150+00:00"
+  },
+  {
+   "id": "bb5b772d56d7215c78546c8e5f1288e5b13fd122",
+   "feed": "BleepingComputer",
+   "category": "セキュリティ(海外)",
+   "title": "New Vim flaw allows Linux, macOS command execution when opening files",
+   "link": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
+   "summary": "A vulnerability in the terminal-based Vim text editor for Linux and other Unix-like systems allows attackers to execute arbitrary operating system commands when users open specially crafted text file…",
+   "published": "2026-12-31T08:15:23+00:00",
+   "fetched": "2027-01-01T02:24:39.845150+00:00"
+  },
+  {
+   "id": "22b25b4411b4522db3ff77dffae51765d2109974",
+   "feed": "はてブ テクノロジー人気",
+   "category": "開発ニュース",
+   "title": "2027年のソフトウェアエンジニアの生存戦略｜サカモト@エンジニアキャリア論",
+   "link": "https://note.com/sakamoto_582/n/nbb51e7e59f0d",
+   "summary": "はじめまして、サカモトです。普段はソフトウェアエンジニアのキャリアについて発信しています。 年末にこうしてnoteを書くのが恒例になっている。今年のテーマは、2027年以降のソフトウェアエンジニアのキャリアだ。 2026年は、我々ソフトウェアエンジニアにとって非常に衝撃的な1年だった。 AIエージェントのおかげで...",
+   "published": "2026-12-31T08:07:56+00:00",
+   "fetched": "2027-01-01T02:24:39.845150+00:00"
+  },
+  {
+   "id": "7e93b30cd9f0fa9005b7b1017ddbd5d3e82d6944",
+   "feed": "Zenn トレンド",
+   "category": "開発ニュース",
+   "title": "mise が便利だからみんなで使おう",
+   "link": "https://zenn.dev/kariya_mitsuru/articles/14191a1da5b253",
+   "summary": "mise が便利なので、みんなで使おう。以上。 出オチ。言いたいことは以上なのだが、これだけだと記事にならないのでもうちょっとだけ続くんじゃ。 mise（「ミーズ」と読む。この頃流行りの女の子ぬいとはちょっと違う。）は、開発ツールのバージョン管理、環境変数の設定、タスクランナーを 1 つにまとめた Rust 製のツールである。まぁ割とありがちなツールのようではあるが、ズボラなオレが推したい理由は…",
+   "published": "2026-12-31T07:42:46+00:00",
+   "fetched": "2027-01-01T02:24:39.845150+00:00"
+  },
+  {
+   "id": "b93384f2185fe818570c18264660dfd95e2d7b5b",
+   "feed": "はてブ テクノロジー人気",
+   "category": "開発ニュース",
+   "title": "GitHub - OWASP/cve-lite-cli: Fast, developer-friendly dependency vulnerability scanner for JavaScript, TypeScript and Python: local lockfile and requirements scanning, OSV matching, direct vs transitive visibility, --fix, SBOMs, and practical remediation",
+   "link": "https://github.com/OWASP/CVE-Lite-CLI",
+   "summary": "You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Relo…",
+   "published": "2026-12-31T07:24:11+00:00",
+   "fetched": "2027-01-01T02:24:39.845150+00:00"
+  },
+  {
+   "id": "5e46f73bca790f0a6e51ca98fc886d16af68c2b0",
+   "feed": "はてブ テクノロジー人気",
+   "category": "開発ニュース",
+   "title": "DBについての基礎説明（MySQL編） - コロプラ 2026年度 新卒研修",
+   "link": "https://speakerdeck.com/colopl/database-fundamentals-mysql-edition",
+   "summary": "コロプラの2026年度新卒研修で、エンジニア向けに実施した「DBについての基礎説明（MySQL編）」の資料です。 MySQL を題材に、RDB の基本や SQL、インデックス、トランザクションと排他制御、実行計画、スケーリングまで、データベースの基礎を一通り紹介しています。",
+   "published": "2026-12-31T06:53:22+00:00",
+   "fetched": "2027-01-01T02:24:39.845150+00:00"
+  },
+  {
+   "id": "3b746ef201db2b38d829fa781c9de220ccf885ea",
+   "feed": "はてブ テクノロジー人気",
+   "category": "開発ニュース",
+   "title": "Cloudflareだけで個人用メールボックスを自作した設計とセキュリティ対策",
+   "link": "https://ayumax.net/ja/entry/2026/12/30/235500/",
+   "summary": "独自ドメインのメール送受信から検索、AI による自動仕分けまでを Cloudflare のサービスだけで完結させる個人用メールボックスを自作し、普段使いしています。 当初はシステム全体の公開を考えましたが、セキュリティの懸念があるので見送りました。 ただ、Cloudflare を組み合わせれば個人でも実用的なメール環境を作...",
+   "published": "2026-12-31T06:21:25+00:00",
+   "fetched": "2027-01-01T02:24:39.845150+00:00"
+  },
+  {
+   "id": "e21b48ca275944986b0f6038bde19396ed389fdb",
+   "feed": "はてブ テクノロジー人気",
+   "category": "開発ニュース",
+   "title": "ntw: タブだけの Wayland コンポジタを Go で作成した",
+   "link": "https://zenn.dev/shougo/articles/ntw-window-manager",
+   "summary": "ntw（Non Tiling Window Manager）は、ウインドウを常に1枚だけ全画面で表示し、タブとワークスペースで切り替える Wayland コンポジタです。 Go で書いていて、wlroots 0.20 を cgo で呼んでいます。ライセンスは MIT です。 ウインドウはすべて全画面。ウインドウを並べて表示するタイリング機能はありません 画面の上...",
+   "published": "2026-12-31T05:42:44+00:00",
+   "fetched": "2027-01-01T02:24:39.845150+00:00"
+  },
+  {
+   "id": "82049dc085a04ded14a4e5399750c213ee6af435",
+   "feed": "はてブ テクノロジー人気",
+   "category": "開発ニュース",
+   "title": "PMBOKはじめの一歩 PMBOKガイド第8版対応 スッキリわかるプロジェクトマネジメントの基本 | 翔泳社",
+   "link": "https://www.shoeisha.co.jp/book/detail/9784825200500",
+   "summary": "ケーススタディで学ぶプロジェクトマネジメントの全体像とPMBOK®のエッセンス 【30秒サマリー】 ■本の結論 本書は、プロジェクトマネジメントの全体像とPMBOK®のエッセンスについて解説する入門書です。世界標準のプロセスマネジメントに興味があるあらゆる人に読んでほしい1冊です。 ■こんな人におすすめ ・プロジェク...",
+   "published": "2026-12-31T05:30:12+00:00",
+   "fetched": "2027-01-01T02:24:39.845150+00:00"
+  },
+  {
+   "id": "9e6cbcad1868ecf87ef91a9ca7a56ea5c88a05a5",
+   "feed": "はてブ テクノロジー人気",
+   "category": "開発ニュース",
+   "title": "みんな現状維持が良い。 AIが仕事を奪う恐怖の消費構造",
+   "link": "https://anond.hatelabo.jp/20261231134748",
+   "summary": "生成AIのニュースが出るたびに、SNSのタイムラインは同じ話題で埋め尽くされる。「もう人間の仕事はなくなる」「知的能力の経済価値は暴落する」「これからは努力しても報われない」。 そして、そうした記事や投稿は驚くほどよく読まれ、シェアされる。 不思議に思ったことはないだろうか。本当に自分の生活が脅かされる...",
+   "published": "2026-12-31T05:09:45+00:00",
+   "fetched": "2027-01-01T02:24:39.845150+00:00"
+  },
+  {
+   "id": "24d6cab8e8a1d2266673e15e096e6c1c8d236e97",
+   "feed": "Zenn トレンド",
+   "category": "開発ニュース",
+   "title": "大学生エンジニアが2026年を振り返った",
+   "link": "https://zenn.dev/takapom/articles/d223cdb10e5c00",
+   "summary": "2026年も残り1日もないですね。 現在、大学4回生の情報学部に所属しているたかぽんです。 2025年の5月からエンジニアを始めてから約1年半となりました。 今回は年末年始に2026年のエンジニア活動を振り返っていた中でふとzennに残したいと思い、書きました。 長年のエンジニア経験の方には刺さりづらいかもですが、学生でエンジニアをしている方や、これから就活を迎えるエンジニアの方に少しでもモチベ…",
+   "published": "2026-12-31T04:23:24+00:00",
+   "fetched": "2027-01-01T02:24:39.845150+00:00"
+  },
+  {
+   "id": "84eb742686a2bf46c0c8bf20613d861b66f38514",
+   "feed": "はてブ テクノロジー人気",
+   "category": "開発ニュース",
+   "title": "2026年 俺が愛した本たち 非技術書編 - じゃあ、おうちで学べる",
+   "link": "https://syu-m-5151.hatenablog.com/entry/2026/12/31/132145",
+   "summary": "私の優柔不断さと記憶力の無さから選書できずにたくさんの本を紹介することになって申し訳ないです。 「この本は外そう」と決めた途端に、どうしても人に話したかったところを思い出すんですよ。 忘れないうちに、そこだけ書いておく。 もう書いたんだから、載せればいいか。 物語の作り方を知りたい人に一冊だけ薦める...",
+   "published": "2026-12-31T04:22:54+00:00",
+   "fetched": "2027-01-01T02:24:39.845150+00:00"
+  },
+  {
+   "id": "671721a40186d362ad9feb836d6e3884567ab9ec",
+   "feed": "Zenn トレンド",
+   "category": "開発ニュース",
+   "title": "2027年に来るとされるAgent SwarmでOSSを作ってみた話",
+   "link": "https://zenn.dev/holy_fox/articles/agent-swarm-message-board",
+   "summary": "こんにちは！AIを使って開発してますか？自分としても2026年はより高度に自立したエージェントで開発を行うやり方が一般化してきた年だとも感じます。（寝ている間もAIに開発を進めさせてる人も多いかなと思います。） また、ここ数ヶ月はAIによるソフトウェア開発の任せ方が、一つのセッションで全工程を行う形から、複数のエージェントで分担する形へ広がってきたとも感じています。ただ、自分もサブエージェントな…",
+   "published": "2026-12-31T02:57:49+00:00",
+   "fetched": "2027-01-01T02:24:39.845150+00:00"
+  },
+  {
+   "id": "b5b267bfc1cda0d0d3979012f60c65793f942a7a",
+   "feed": "The Hacker News",
+   "category": "セキュリティ(海外)",
+   "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
+   "link": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
+   "summary": "The U.S. National Institute of Standards and Technology has deprecated P-256 and Ed25519, two widely used signature and key-exchange algorithms, and will disallow their use for new digital signatures…",
+   "published": "2026-12-31T02:17:50+00:00",
+   "fetched": "2027-01-01T02:24:39.845150+00:00"
+  },
   {
    "id": "f875855ef455d39c041b99aa26530ec5196fc2e6",
    "feed": "はてブ テクノロジー人気",
@@ -114,6 +764,26 @@
    "fetched": "2026-12-31T02:08:13.464184+00:00"
   },
   {
+   "id": "1aebd40794fb441221aafd6097950d3f112eb15c",
+   "feed": "The Hacker News",
+   "category": "セキュリティ(海外)",
+   "title": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
+   "link": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
+   "summary": "Attackers took over the work accounts of two Zoho employees through social engineering and used one of the accounts to \"copy information from the system where we keep our customer records,\" the busin…",
+   "published": "2026-12-31T01:18:44+00:00",
+   "fetched": "2027-01-01T02:24:39.845150+00:00"
+  },
+  {
+   "id": "bb9191557908e17c8872df45e92bad461c6c5876",
+   "feed": "はてブ テクノロジー人気",
+   "category": "開発ニュース",
+   "title": "GitHub - poteto/brainmaxxing: stupid simple persistent memory and skill improvement",
+   "link": "https://github.com/poteto/brainmaxxing",
+   "summary": "Stupid simple persistent memory for Claude Code. A markdown vault that your agent reads at session start and writes to when it learns something. It's also an Obsidian vault, so you can browse your ag…",
+   "published": "2026-12-31T01:15:38+00:00",
+   "fetched": "2027-01-01T02:24:39.845150+00:00"
+  },
+  {
    "id": "b2147cb5a30c469b3540f74da69b7842cdaea634",
    "feed": "The Hacker News",
    "category": "セキュリティ(海外)",
@@ -122,6 +792,36 @@
    "summary": "An artificial intelligence (AI)-assisted operation has abused the anonymous ticket-creation functionality on HaloPSA 24 days before details of Halo2Shell became public. The activity involved Numa, an…",
    "published": "2026-12-31T01:14:13+00:00",
    "fetched": "2026-12-31T02:08:13.464184+00:00"
+  },
+  {
+   "id": "012f29eb8bf6b9aa4fa3890c91722a56b4a5c59f",
+   "feed": "Zenn トレンド",
+   "category": "開発ニュース",
+   "title": "神の存在証明に学ぶLeanの活用と限界について",
+   "link": "https://zenn.dev/uzuraming/articles/22b705a5d94195",
+   "summary": "※哲学の専門家でもLeanの専門家でもないです、ほんわかレス推奨です 昨今Leanという言語をよく耳にします。 何やら論理的に矛盾がないかを型の判定で機械が調べてくれる言語らしく、興味を持っております。 というのも現在、お仕事ではAI駆動開発とBDDを組み合わせています。Gherkinを使って振る舞いを自然言語で定義し、それと対になる実装と試験を書く進め方です。 品質は担保しやすくなりましたが、…",
+   "published": "2026-12-31T01:02:40+00:00",
+   "fetched": "2027-01-01T02:24:39.845150+00:00"
+  },
+  {
+   "id": "f55699659fe27d5a60aef161141cb0d8040ca6a3",
+   "feed": "Zenn トレンド",
+   "category": "開発ニュース",
+   "title": "とあるプロジェクトのバックエンド開発振り返り②開発プロセスとAPI設計編",
+   "link": "https://zenn.dev/ncdc/articles/7fe346b2a75c9b",
+   "summary": "これは数ヶ月、数年先に自分で見返すための備忘録だ。 2026年に経験したとある開発プロジェクトを技術的な観点で振り返ってみる。 よくあるバックエンドのAPIの開発だ。 今回はテストやレビューといった開発の進め方とAPIの設計について、振り返りや気づき、学びを書き溜めておくことにする。 DB周りの振り返りは以下記事に書いた。 PJ固有すぎる内容は書けないので、そこはご了承ください。 チームメンバー…",
+   "published": "2026-12-31T00:34:47+00:00",
+   "fetched": "2027-01-01T02:24:39.845150+00:00"
+  },
+  {
+   "id": "312e27ad179ab453234c6b43b93a9610b84114e4",
+   "feed": "はてブ テクノロジー人気",
+   "category": "開発ニュース",
+   "title": "Excelのガントチャートも高額SaaSもやめた。現役PMPが「HTMLファイル1枚」のPMツールを20日間でv2.4まで育てた記録｜LEE ｜ PMP × 現役インフラエンジニア",
+   "link": "https://note.com/joyful_toucan209/n/na2961dee9c61",
+   "summary": "Excelのガントチャートも高額SaaSもやめた。現役PMPが「HTMLファイル1枚」のPMツールを20日間でv2.4まで育てた記録 こんにちは、LEEです。 普段は現役のインフラエンジニアとしてネットワークやクラウド基盤のプロジェクトマネジメント（PM）を担当しています。PMP®や情報処理安全確保支援士の知見をもとに、自社ブログ...",
+   "published": "2026-12-30T23:59:08+00:00",
+   "fetched": "2027-01-01T02:24:39.845150+00:00"
   },
   {
    "id": "e19e69fb326604d19b3929082e4bf57651219e45",
@@ -494,6 +1194,16 @@
    "fetched": "2026-12-31T02:08:13.464184+00:00"
   },
   {
+   "id": "b2d83cf3e7f4d085ca8fd13569f91799f8feae97",
+   "feed": "Zenn トレンド",
+   "category": "開発ニュース",
+   "title": "開発環境現状確認 2026/12",
+   "link": "https://zenn.dev/smartcamp/articles/ee8b50090c294b",
+   "summary": "2026年も終わろうとしているので開発環境を振り返ってみたいと思います。 2026年3月時点の記事はこちら Zed を使っていましたが Neovim に乗り換えました。 シンプルで軽量なのが魅力で Zed を使っていたのですが色々な機能が追加されて動作も重くなってきたので Neovim に移行しました。 設定・プラグイン周りは AI で簡単に整備できるようになったのでありがたいです。 いい感じに…",
+   "published": "2026-12-30T13:56:34+00:00",
+   "fetched": "2027-01-01T02:24:39.845150+00:00"
+  },
+  {
    "id": "2b28e85643458f979f4db3fcdbd65e9b71988e67",
    "feed": "Hacker News (front page)",
    "category": "開発ニュース",
@@ -684,6 +1394,16 @@
    "fetched": "2026-12-31T02:08:13.464184+00:00"
   },
   {
+   "id": "3e49f8cad93ac693108d5fe30cd38befb14d65fc",
+   "feed": "はてブ テクノロジー人気",
+   "category": "開発ニュース",
+   "title": "「AIくささ」の指摘まとめ 2026年版 - Qiita",
+   "link": "https://qiita.com/piijey/items/5e60a15028b305d2f285",
+   "summary": "Deleted articles cannot be recovered. Draft of this article would be also deleted. Are you sure you want to delete this article? 「slop」がMerriam-Websterの今年の単語1に選ばれてから、1年が経った。 ブログやSNS、仕事の文書を読んでいると、どことな…",
+   "published": "2026-12-30T06:11:34+00:00",
+   "fetched": "2027-01-01T02:24:39.845150+00:00"
+  },
+  {
    "id": "33d5ffa3ae0e4dfee76ff740ef21858b00810215",
    "feed": "はてブ テクノロジー人気",
    "category": "開発ニュース",
@@ -722,6 +1442,16 @@
    "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday placed four vulnerabilities affecting Teclib GLPI, pluginsGLPI, CAREL boss supervisors, and Nu.Validator to its Known Explo…",
    "published": "2026-12-30T05:18:45+00:00",
    "fetched": "2026-12-31T02:08:13.464184+00:00"
+  },
+  {
+   "id": "a7b461b1281ae44c894356514ef057ef526b0ea8",
+   "feed": "Zenn トレンド",
+   "category": "開発ニュース",
+   "title": "AI駆動開発をリードする6人と振り返る、激動の2026年",
+   "link": "https://zenn.dev/isamisushi/articles/597133d71880c6",
+   "summary": "自分が作ったOSSが、ある日100倍速くなった。使っている人たちも喜んでいる。 うれしい話のはずですが、「ccusage」作者のryoppippiさんはそのとき、こう思ったそうです。 なるほど、じゃあ俺は手でコードを書くのは終わったんだな 2026年5月の話です。今年は、エンジニアの仕事の前提が変わるようなことが、次々に起きた一年でした。 こんにちは。ポッドキャスト「はろーわーるど！」のYuya…",
+   "published": "2026-12-30T04:34:18+00:00",
+   "fetched": "2027-01-01T02:24:39.845150+00:00"
   },
   {
    "id": "402ac5ba3bd3b86fe3a6d17d7281623232c4b7dc",
@@ -2292,6 +3022,16 @@
    "summary": "",
    "published": "2026-12-28T07:11:21+00:00",
    "fetched": "2026-12-29T04:06:53.833629+00:00"
+  },
+  {
+   "id": "9b7db0850c746f1202d593376597f39fd10b2968",
+   "feed": "はてブ テクノロジー人気",
+   "category": "開発ニュース",
+   "title": "AI 2027",
+   "link": "https://ai-2027.com/ja",
+   "summary": "Daniel Kokotajlo, Scott Alexander, Thomas Larsen, Eli Lifland, Romeo Dean 私たちは、今後10年間における超人的AIの影響は計り知れないものであり、産業革命をも超える影響をもたらすと予測しています。OpenAI、Google DeepMind、AnthropicのCEOたちはいずれも、AGIが今後5年以内に到来すると予測して…",
+   "published": "2026-12-28T07:06:28+00:00",
+   "fetched": "2027-01-01T02:24:39.845150+00:00"
   },
   {
    "id": "02cfb83ca9935deef60912a47c2f906e1ae12a9b",
@@ -7882,6 +8622,16 @@
    "summary": "Article URL: https://iacr.org/policy/ai_statement.html Comments URL: https://news.ycombinator.com/item?id=50998800 Points: 48 # Comments: 11",
    "published": "2026-12-21T22:56:11+00:00",
    "fetched": "2026-12-22T02:59:29.207482+00:00"
+  },
+  {
+   "id": "59d6b7d8731fea55874aa798f8383e23eb95abba",
+   "feed": "はてブ テクノロジー人気",
+   "category": "開発ニュース",
+   "title": "AIワームが工場を爆発させる - ラック・セキュリティごった煮ブログ",
+   "link": "https://devblog.lac.co.jp/entry/20261218",
+   "summary": "※本稿の記載は、すべて私見に基づくものであり、私の所属する会社や部門の見解を代表するものではありません。 こんにちは。ディオゲネスです。 AIによるサイバー攻撃の脅威が、電気・水道などの重要インフラ設備や工場設備など、より物理的な被害をもたらしやすい、「いわゆるOTシステムの領域」にも迫っているのではな...",
+   "published": "2026-12-21T22:47:38+00:00",
+   "fetched": "2027-01-01T02:24:39.845150+00:00"
   },
   {
    "id": "80315341bc6873ff1f90c3f040e01c89f8417201",
@@ -26932,1146 +27682,6 @@
    "summary": "2026年11月29日のYAPC::Tokyo 2026(Day 2・Track C)で登壇したときの資料です。 15年前、事業会社のCTOとして「技術力評価会」を作り、技術力を評価して伸ばす仕組みを運用してきました。続けるなかで、同じ能力でも、誰と組むか、どんな役割を担うかによって成果が変わるこ…",
    "published": "2026-12-02T02:36:30+00:00",
    "fetched": "2026-12-02T17:14:13.236971+00:00"
-  },
-  {
-   "id": "a2c410cb7e3e1527e4f4f8f18d35207c74fb942b",
-   "feed": "はてブ テクノロジー人気",
-   "category": "開発ニュース",
-   "title": "「Chrome」で「XSLT」が効かなくて困った！――以前の表示を取り戻す「XMLNest」／RSSフィードやサイトマップなども見やすく表示可能、困ってなくても割と便利【レビュー】",
-   "link": "https://forest.watch.impress.co.jp/docs/review/2161043.html",
-   "summary": "",
-   "published": "2026-12-02T02:09:41+00:00",
-   "fetched": "2026-12-02T17:14:13.236971+00:00"
-  },
-  {
-   "id": "e7752a0d4278b38497c639f7393aaa183d57a43f",
-   "feed": "Security NEXT",
-   "category": "セキュリティ(国内)",
-   "title": "「HPE Networking COP」に複数の脆弱性 - クリティカルが12件",
-   "link": "https://www.security-next.com/193627",
-   "summary": "Hewlett Packard Enterprise（HPE）が提供するネットワーク管理製品「HPE Networking Central On-Premises（COP）」に深刻な脆弱性が明らかとなった。修正版を提供している。",
-   "published": "2026-12-02T02:00:17+00:00",
-   "fetched": "2026-12-02T17:14:13.236971+00:00"
-  },
-  {
-   "id": "4c7df6b8bd514c5ba8e43fddfc77dafe5bc42962",
-   "feed": "Hacker News (front page)",
-   "category": "開発ニュース",
-   "title": "Code-driven AI illustrations are more useful than images from image models",
-   "link": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
-   "summary": "Article URL: https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/ Comments URL: https://news.ycombinator.com/item?id=50724017 Points: 389 # Comments: 182",
-   "published": "2026-12-02T01:56:11+00:00",
-   "fetched": "2026-12-02T17:14:13.236971+00:00"
-  },
-  {
-   "id": "7984109ef42e85cd1957747dd2f0c7dfc45280c2",
-   "feed": "はてブ テクノロジー人気",
-   "category": "開発ニュース",
-   "title": "突撃！隣の自律型AIエージェント環境 2026 - freee Developers Hub",
-   "link": "https://developers.freee.co.jp/entry/remote-2026",
-   "summary": "債権債務ドメインでエンジニアをやっている jaxx です。今年もアドベントカレンダーの季節がやってきましたね。freee Developers Advent Calendar 2026 の 2 日目の記事となります。 毎年「突撃！隣のリモート・オフィス環境」というエントリーを書いていますが、今年は趣向を変えて、各自がプライベートや社内で構築し...",
-   "published": "2026-12-02T01:28:19+00:00",
-   "fetched": "2026-12-02T17:14:13.236971+00:00"
-  },
-  {
-   "id": "6a950e9a281f4223c83de93755dcf07124745d23",
-   "feed": "Zenn トレンド",
-   "category": "開発ニュース",
-   "title": "2000件のリグレッションテストを捨てて、パターン網羅型からユーザーストーリーベースへ",
-   "link": "https://zenn.dev/bitkey_dev/articles/14e14a3f223874",
-   "summary": "ビットキーで workhub の開発プロセス改善に取り組んでいる takumi_sakao です。 E2Eテストを軸に、テスト結果を可視化して改善につなげる仕組みをつくったり、変更の影響範囲を確認・検証を実施しています。 2025年11月にQAからSETに転身しました。開発経験はほぼゼロの状態からのスタートで、2026年1月からE2Eテストに取り組んできました。 今は開発チームの一員として「自分…",
-   "published": "2026-12-02T01:00:10+00:00",
-   "fetched": "2026-12-02T17:14:13.236971+00:00"
-  },
-  {
-   "id": "bc310110add1dce7340fb26094163f3808d31147",
-   "feed": "Zenn トレンド",
-   "category": "開発ニュース",
-   "title": "マネジメントされる側の仕事は「文句」を言うこと",
-   "link": "https://zenn.dev/dinii/articles/890aaffdf0dfeb",
-   "summary": "修正や追加の提案は、コメントまたはGitHubの編集リクエストでお待ちしております。 この記事はダイニー Advent Calendar 2026 2日目の記事です。 ダイニーで一番若いエンジニアのriya amemiya(21歳)です。 2026年11月13日に、次のイベントでこの記事と同じタイトルのLTをしました。 私自身もマネジメントされる側の一人です。 1on1での部下の仕事は、進捗の報…",
-   "published": "2026-12-02T01:00:09+00:00",
-   "fetched": "2026-12-02T17:14:13.236971+00:00"
-  },
-  {
-   "id": "4d293b8a8bca7af9386bd3377a50b6e0b424e507",
-   "feed": "はてブ テクノロジー人気",
-   "category": "開発ニュース",
-   "title": "データ移行・パーティション管理も完全無料の時代に！ 「disk-manage」がGitHubで公開／市販ツールの有料版に相当する機能をオープンソースで【やじうまの杜】",
-   "link": "https://forest.watch.impress.co.jp/docs/serial/yajiuma/2161044.html",
-   "summary": "",
-   "published": "2026-12-02T00:54:24+00:00",
-   "fetched": "2026-12-02T17:14:13.236971+00:00"
-  },
-  {
-   "id": "e6fd75cd6e46881751d9bb56abfc7428c94255f8",
-   "feed": "はてブ テクノロジー人気",
-   "category": "開発ニュース",
-   "title": "AIの向こう側の分かってない人に説明するのは嫌だよなぁ",
-   "link": "https://karino2.github.io/2026/11/19/dislike_explanation_to_clueless_behaind_ai.html",
-   "summary": "例えば自分の作っているものをAIにレビューさせて、こういう問題があるかもしれない、と返す機能があったとする。 それを参考に問題がある所を直すのはなかなか良いと思う。 けど、上司がそれを生成して、これをなぜ直さなくていいのか説明してくれ、とか言われたらすげー嫌だよなぁ。 最近のLLMは割とちゃんと分かって...",
-   "published": "2026-12-02T00:34:58+00:00",
-   "fetched": "2026-12-02T17:14:13.236971+00:00"
-  },
-  {
-   "id": "b1627e39b736150a549fa06ea3c357c41458f68c",
-   "feed": "JVN 脆弱性対策情報",
-   "category": "セキュリティ(国内)",
-   "title": "OpenSSLにおける脆弱性に対するアップデート（2026年12月1日）",
-   "link": "https://jvn.jp/vu/JVNVU93781704/",
-   "summary": "OpenSSL ProjectからOpenSSL Security Advisory [1st December 2026]が公開されました。",
-   "published": "2026-12-02T00:30:30+00:00",
-   "fetched": "2026-12-02T17:14:13.236971+00:00"
-  },
-  {
-   "id": "79997d3d00b7fc5b722346077665eb8793373e50",
-   "feed": "JVN 脆弱性対策情報",
-   "category": "セキュリティ(国内)",
-   "title": "CISA ICS Advisory / ICS Medical Advisory（2026年12月01日）",
-   "link": "https://jvn.jp/vu/JVNVU96910018/",
-   "summary": "米国CISAがCISA ICS Advisory / ICS Medical Advisoryを公表しました。",
-   "published": "2026-12-02T00:30:15+00:00",
-   "fetched": "2026-12-02T17:14:13.236971+00:00"
-  },
-  {
-   "id": "611bd753cf2f02f88fb3ce9eb83047c2aa277cf3",
-   "feed": "Zenn トレンド",
-   "category": "開発ニュース",
-   "title": "状態を上書きするか、操作を記録するかで変わるデータモデリング",
-   "link": "https://zenn.dev/hacobell_dev/articles/crud-vs-event-based-modeling",
-   "summary": "この記事は「Hacobell Developers Advent Calendar 2026」ー 2日目の記事です。 データ設計では、データを 1 行で持ち、変更があるたびに UPDATE で書き換える、CRUD をベースにしたモデリングがよく使われます。一方で、状態を上書きせず、行われた操作を 1 件ずつ記録していくモデリングもあります。直近の開発で、この 2 つを比べる機会がありました。 こ…",
-   "published": "2026-12-02T00:30:05+00:00",
-   "fetched": "2026-12-02T17:14:13.236971+00:00"
-  },
-  {
-   "id": "033c0baf6c59474bd061e88fee3de17ac19b22bf",
-   "feed": "JVN 脆弱性対策情報",
-   "category": "セキュリティ(国内)",
-   "title": "Siemens製品に対するアップデート（2026年12月）",
-   "link": "https://jvn.jp/vu/JVNVU94213869/",
-   "summary": "Siemensから各製品向けのアドバイザリが公表されました。",
-   "published": "2026-12-02T00:30:00+00:00",
-   "fetched": "2026-12-02T17:14:13.236971+00:00"
-  },
-  {
-   "id": "97729d546fb1aed54d180e9a67d3144b9997b11d",
-   "feed": "Security NEXT",
-   "category": "セキュリティ(国内)",
-   "title": "「Red Hat OpenShift」にクラスタ管理権限を奪われる脆弱性",
-   "link": "https://www.security-next.com/193616",
-   "summary": "Red Hatが提供するコンテナ管理基盤「Red Hat OpenShift Container Platform」に、クラスタ全体の管理者権限を奪われるおそれがある脆弱性が明らかとなった。",
-   "published": "2026-12-02T00:24:49+00:00",
-   "fetched": "2026-12-02T17:14:13.236971+00:00"
-  },
-  {
-   "id": "31c1b494902c18f8c9844110d3f6424871d17a9e",
-   "feed": "Security NEXT",
-   "category": "セキュリティ(国内)",
-   "title": "「Joomla」にあらたな脆弱性 - 前回から1週間で再度更新",
-   "link": "https://www.security-next.com/193621",
-   "summary": "コンテンツマネジメントシステム（CMS）の「Joomla」に深刻な脆弱性が明らかとなった。開発チームは修正版を公開し、早急にアップデートするよう呼びかけている。",
-   "published": "2026-12-02T00:24:00+00:00",
-   "fetched": "2026-12-02T17:14:13.236971+00:00"
-  },
-  {
-   "id": "9d7db33af85b9dbe02d0b69c7763dde90f4aafdc",
-   "feed": "はてブ テクノロジー人気",
-   "category": "開発ニュース",
-   "title": "OpenStackを食べた - NTT docomo Business Engineers' Blog",
-   "link": "https://engineers.ntt.com/entry/202612-adventcalender-day2-edible-openstack/entry",
-   "summary": "この記事は、NTT docomo Business Advent Calendar 2026 2日目の記事です。 SDPF(Smart Data Platform)クラウド仮想サーバーチームではOpenStackの開発・運用をしています。このたび、食べられるOpenStackがリリースされたので、食べてみました。 はじめに OpenStack の歴史 リリース名の決め方 年号ベースのバージョン.…",
-   "published": "2026-12-02T00:13:16+00:00",
-   "fetched": "2026-12-02T17:14:13.236971+00:00"
-  },
-  {
-   "id": "e2e4d7d4f79e5def04033d878aab3b1c1ebf72f5",
-   "feed": "Hacker News (front page)",
-   "category": "開発ニュース",
-   "title": "Finding your ISP router's credentials",
-   "link": "https://xetera.dev/article/finding-your-isp-routers-credentials",
-   "summary": "Article URL: https://xetera.dev/article/finding-your-isp-routers-credentials Comments URL: https://news.ycombinator.com/item?id=50723105 Points: 256 # Comments: 104",
-   "published": "2026-12-02T00:08:29+00:00",
-   "fetched": "2026-12-02T17:14:13.236971+00:00"
-  },
-  {
-   "id": "0276848361806dc3a6a19be81486e399f6a1ce1e",
-   "feed": "JPCERT/CC",
-   "category": "セキュリティ(国内)",
-   "title": "Weekly Report: GeoServerに複数の脆弱性",
-   "link": "https://www.jpcert.or.jp/wr/2026/wr261202.html#1",
-   "summary": "GeoServerに複数の脆弱性",
-   "published": "2026-12-02T00:07:00+00:00",
-   "fetched": "2026-12-02T17:14:13.236971+00:00"
-  },
-  {
-   "id": "3ce006cd943dc51f9fb74dcecbdadb9cf09c2a6a",
-   "feed": "JPCERT/CC",
-   "category": "セキュリティ(国内)",
-   "title": "Weekly Report: Drupal coreに例外的状況に対する確認が不適切である脆弱性",
-   "link": "https://www.jpcert.or.jp/wr/2026/wr261202.html#2",
-   "summary": "Drupal coreに例外的状況に対する確認が不適切である脆弱性",
-   "published": "2026-12-02T00:07:00+00:00",
-   "fetched": "2026-12-02T17:14:13.236971+00:00"
-  },
-  {
-   "id": "343b50a5dacc29adbc3624cb936e21dafce9af9f",
-   "feed": "JPCERT/CC",
-   "category": "セキュリティ(国内)",
-   "title": "Weekly Report: 複数のJenkinsプラグインに脆弱性",
-   "link": "https://www.jpcert.or.jp/wr/2026/wr261202.html#3",
-   "summary": "複数のJenkinsプラグインに脆弱性",
-   "published": "2026-12-02T00:07:00+00:00",
-   "fetched": "2026-12-02T17:14:13.236971+00:00"
-  },
-  {
-   "id": "1be8be633cd6703ab5b9c081f107e1feee7b7619",
-   "feed": "JPCERT/CC",
-   "category": "セキュリティ(国内)",
-   "title": "Weekly Report: 複数のMozilla製品に脆弱性",
-   "link": "https://www.jpcert.or.jp/wr/2026/wr261202.html#4",
-   "summary": "複数のMozilla製品に脆弱性",
-   "published": "2026-12-02T00:07:00+00:00",
-   "fetched": "2026-12-02T17:14:13.236971+00:00"
-  },
-  {
-   "id": "ce03d02b2c871497012b4aec123cfe16b61e84a9",
-   "feed": "JPCERT/CC",
-   "category": "セキュリティ(国内)",
-   "title": "Weekly Report: Apache Tomcatに複数の脆弱性",
-   "link": "https://www.jpcert.or.jp/wr/2026/wr261202.html#5",
-   "summary": "Apache Tomcatに複数の脆弱性",
-   "published": "2026-12-02T00:07:00+00:00",
-   "fetched": "2026-12-02T17:14:13.236971+00:00"
-  },
-  {
-   "id": "d6852a1463d5d6a87c74e196755f3d39e5be4b26",
-   "feed": "JPCERT/CC",
-   "category": "セキュリティ(国内)",
-   "title": "Weekly Report: OpenSSLに複数の脆弱性",
-   "link": "https://www.jpcert.or.jp/wr/2026/wr261202.html#6",
-   "summary": "OpenSSLに複数の脆弱性",
-   "published": "2026-12-02T00:07:00+00:00",
-   "fetched": "2026-12-02T17:14:13.236971+00:00"
-  },
-  {
-   "id": "2d195173801377c5cc28e85d60d746131151ebdd",
-   "feed": "JPCERT/CC",
-   "category": "セキュリティ(国内)",
-   "title": "Weekly Report: 複数のVMware製品に脆弱性",
-   "link": "https://www.jpcert.or.jp/wr/2026/wr261202.html#7",
-   "summary": "複数のVMware製品に脆弱性",
-   "published": "2026-12-02T00:07:00+00:00",
-   "fetched": "2026-12-02T17:14:13.236971+00:00"
-  },
-  {
-   "id": "120de2ef23cd14d338d4ee67d0aea3e9d0ce9ecd",
-   "feed": "JPCERT/CC",
-   "category": "セキュリティ(国内)",
-   "title": "Weekly Report: 複数のASUS製品に脆弱性",
-   "link": "https://www.jpcert.or.jp/wr/2026/wr261202.html#8",
-   "summary": "複数のASUS製品に脆弱性",
-   "published": "2026-12-02T00:07:00+00:00",
-   "fetched": "2026-12-02T17:14:13.236971+00:00"
-  },
-  {
-   "id": "6630afa4e146b8da8a447648171912a2e8f435d8",
-   "feed": "JPCERT/CC",
-   "category": "セキュリティ(国内)",
-   "title": "Weekly Report: 複数のAdobe製品に脆弱性",
-   "link": "https://www.jpcert.or.jp/wr/2026/wr261202.html#9",
-   "summary": "複数のAdobe製品に脆弱性",
-   "published": "2026-12-02T00:07:00+00:00",
-   "fetched": "2026-12-02T17:14:13.236971+00:00"
-  },
-  {
-   "id": "7c66787d3f3b5b69dd7cb30feb9e5382d7b6406f",
-   "feed": "JPCERT/CC",
-   "category": "セキュリティ(国内)",
-   "title": "Weekly Report: Hex.pmに信頼できないデータのデシリアライゼーションの脆弱性",
-   "link": "https://www.jpcert.or.jp/wr/2026/wr261202.html#10",
-   "summary": "Hex.pmに信頼できないデータのデシリアライゼーションの脆弱性",
-   "published": "2026-12-02T00:07:00+00:00",
-   "fetched": "2026-12-02T17:14:13.236971+00:00"
-  },
-  {
-   "id": "6767a8464482acde8f43a27808a1089437989931",
-   "feed": "JPCERT/CC",
-   "category": "セキュリティ(国内)",
-   "title": "Weekly Report: Ghostscriptに解放済みメモリの使用の脆弱性",
-   "link": "https://www.jpcert.or.jp/wr/2026/wr261202.html#11",
-   "summary": "Ghostscriptに解放済みメモリの使用の脆弱性",
-   "published": "2026-12-02T00:07:00+00:00",
-   "fetched": "2026-12-02T17:14:13.236971+00:00"
-  },
-  {
-   "id": "1c3b2e8cf614e12312cf04fc25c892e02ed294a9",
-   "feed": "JPCERT/CC",
-   "category": "セキュリティ(国内)",
-   "title": "Weekly Report: 複数のElastic製品に脆弱性",
-   "link": "https://www.jpcert.or.jp/wr/2026/wr261202.html#12",
-   "summary": "複数のElastic製品に脆弱性",
-   "published": "2026-12-02T00:07:00+00:00",
-   "fetched": "2026-12-02T17:14:13.236971+00:00"
-  },
-  {
-   "id": "dc87376d3843bde5bd3c92dfcbd7c6f0d162ff38",
-   "feed": "JPCERT/CC",
-   "category": "セキュリティ(国内)",
-   "title": "Weekly Report: Google Chromeに不適切な入力検証の脆弱性",
-   "link": "https://www.jpcert.or.jp/wr/2026/wr261202.html#13",
-   "summary": "Google Chromeに不適切な入力検証の脆弱性",
-   "published": "2026-12-02T00:07:00+00:00",
-   "fetched": "2026-12-02T17:14:13.236971+00:00"
-  },
-  {
-   "id": "32f3c1472305d5c91af6ec69b1798b98edd54f61",
-   "feed": "JPCERT/CC",
-   "category": "セキュリティ(国内)",
-   "title": "Weekly Report: 複数のHPE製品に脆弱性",
-   "link": "https://www.jpcert.or.jp/wr/2026/wr261202.html#14",
-   "summary": "複数のHPE製品に脆弱性",
-   "published": "2026-12-02T00:07:00+00:00",
-   "fetched": "2026-12-02T17:14:13.236971+00:00"
-  },
-  {
-   "id": "715fb519d1110678dc1ffa755d734cdc4c6d9bc6",
-   "feed": "JPCERT/CC",
-   "category": "セキュリティ(国内)",
-   "title": "Weekly Report: JPCERT/CCが「TSUBAMEレポート Overflow（2026年7-9月）」を公開",
-   "link": "https://www.jpcert.or.jp/wr/2026/wr261202.html#15",
-   "summary": "JPCERT/CCが「TSUBAMEレポート Overflow（2026年7-9月）」を公開",
-   "published": "2026-12-02T00:07:00+00:00",
-   "fetched": "2026-12-02T17:14:13.236971+00:00"
-  },
-  {
-   "id": "e060ff66c94cf5449b67bdfdb9e0e230f37b26c6",
-   "feed": "Zenn トレンド",
-   "category": "開発ニュース",
-   "title": "android CLIを使って、Compose PreviewのUI差分をスクショテストなしでASを開かずにPR上で確認する",
-   "link": "https://zenn.dev/syarihu/articles/0fc1c752ced34b",
-   "summary": "2026年10月にandroid CLIへ入った android preview render を使うと、Android Studioもエミュレータも使わずにCompose PreviewをPNGにできる 「状態ごとにPreviewを作る」をCompose実装の規約に書き、「Composableの変更があればbefore/afterを撮ってPR本文に表で貼る」をPR作成のskillに書いておくと…",
-   "published": "2026-12-02T00:00:06+00:00",
-   "fetched": "2026-12-02T17:14:13.236971+00:00"
-  },
-  {
-   "id": "f40ec7c0ef6f512f65f9e8cffd01a5e7b056d33e",
-   "feed": "Zenn トレンド",
-   "category": "開発ニュース",
-   "title": "NotebookLM を Claude Code で使う：公式 MCP でメモを入れ、原本は Git に残す",
-   "link": "https://zenn.dev/motowo/articles/notebooklm-mcp-claude-code",
-   "summary": "スクラップが 300 件を超え、どこに何を書いたかを grep では探しきれなくなりました。原本は Git に残したまま、NotebookLM（現 Gemini Notebook）に Claude Code から公式の MCP サーバー（以下、公式 MCP）で写しを入れ、Gemini アプリで複数のノートブックをまたいで聞くところまでは、公式の方法でできます。MCP は、AI のアプリに外部のツ…",
-   "published": "2026-12-01T23:00:07+00:00",
-   "fetched": "2026-12-02T17:14:13.236971+00:00"
-  },
-  {
-   "id": "10b67b590633d9048686cfeca980af1686c4cec8",
-   "feed": "Zenn トレンド",
-   "category": "開発ニュース",
-   "title": "AIに直接バイナリを編集させたら、コンパイラの-O3よりも早くなり、その正しさもLean 4で証明できた話",
-   "link": "https://zenn.dev/koukyosyumei/articles/c12422d128b9c6",
-   "summary": "こんにちは。コロンビア大学でシステムセキュリティ・ソフトウェア検証などを研究している Koukyosyumei です。 前回の記事では、Rustのような型システムをアセンブリそのものに導入することで、機械語レベルでメモリ安全性を検査し、さらにその型検査器の健全性をLean 4で証明するNoCompilerというツールを紹介しました。 さて、今回はNoCompilerに、2つの機械語プログラムの機…",
-   "published": "2026-12-01T22:42:35+00:00",
-   "fetched": "2026-12-02T17:14:13.236971+00:00"
-  },
-  {
-   "id": "63db91560885260328041823ebc1c3b1328521ab",
-   "feed": "はてブ テクノロジー人気",
-   "category": "開発ニュース",
-   "title": "大昔にWindowsのプログラムを作ろうとして絶望したとき - 覚書",
-   "link": "https://satoru-takeuchi.hatenablog.com/entry/2026/12/01/233239",
-   "summary": "この記事は最近ではなく、私がプログラミングを始めた約30年前の話です。当時の私が実力不足の状態でWindowsのプログラミングをしようとして挫折したという笑い話です。ためになることは多分ないです。 当時の私はCで単純なデータ処理、テキスト処理をするプログラムを作ることができました。コードはmain関数から始まり...",
-   "published": "2026-12-01T22:35:25+00:00",
-   "fetched": "2026-12-02T17:14:13.236971+00:00"
-  },
-  {
-   "id": "c42a6f5b4877f928f311281ffb7a01a43d27c5a0",
-   "feed": "Hacker News (front page)",
-   "category": "開発ニュース",
-   "title": "The Moat Is Sinking",
-   "link": "https://sharamp.com/personal/moat/",
-   "summary": "Article URL: https://sharamp.com/personal/moat/ Comments URL: https://news.ycombinator.com/item?id=50721809 Points: 245 # Comments: 269",
-   "published": "2026-12-01T22:15:36+00:00",
-   "fetched": "2026-12-02T17:14:13.236971+00:00"
-  },
-  {
-   "id": "5e196d9cb0a0cbe5e39e6e17020d3c5441fa28e5",
-   "feed": "はてブ テクノロジー人気",
-   "category": "開発ニュース",
-   "title": "グループ内でAI製アプリを共有できるサイトを運営して1年が経ちました - KAYAC Engineers' Blog",
-   "link": "https://techblog.kayac.com/intro-zaproom",
-   "summary": "こんにちはmacopyです。この記事は面白法人グループAdvent Calendar 2026 1日目の記事です。 さて、ここ1年の出来事としてはコーディングエージェントの一般化が挙げられるかと思います。その結果、ITエンジニア以外でもAIを使えば簡単にWebアプリを作れる時代になりました。 私はこのようなAIに作らせた社内向けのWebア...",
-   "published": "2026-12-01T22:13:44+00:00",
-   "fetched": "2026-12-03T21:19:46.697223+00:00"
-  },
-  {
-   "id": "2608315e2edd7160cb44519c75b607b377339bf4",
-   "feed": "Zenn トレンド",
-   "category": "開発ニュース",
-   "title": "LLMアプリケーション評価のアンチパターン7選",
-   "link": "https://zenn.dev/aishift/articles/7246500ac3064f",
-   "summary": "この記事はCyberAgent 26th Fresh Engineer's Advent Calendar 2026の2日目の記事です。 こんにちは、AI Shift AIチームの林崎 (@u_hyszk) です。 筆者は新卒でAI Shiftに入社し、お客様向けに構築したLLMアプリケーションの評価全般を担当しています。ここでの「評価」とは、LLMの入出力だけでなく、ユーザーの行動ログやフィー…",
-   "published": "2026-12-01T22:00:06+00:00",
-   "fetched": "2026-12-02T17:14:13.236971+00:00"
-  },
-  {
-   "id": "35b39193e3dc6c9e7c9815048f89909392c42a2c",
-   "feed": "BleepingComputer",
-   "category": "セキュリティ(海外)",
-   "title": "Docker Sandboxes bug could leak AI API keys via malicious updates",
-   "link": "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/",
-   "summary": "A vulnerability in Docker Sandboxes, a tool for running AI coding agents in isolated environments, could leak developers' API keys to an attacker distributing malicious updates to third-party agent k…",
-   "published": "2026-12-01T21:59:05+00:00",
-   "fetched": "2026-12-02T17:14:13.236971+00:00"
-  },
-  {
-   "id": "47791df6de6b9381b238bf637a24769cb3676d19",
-   "feed": "Hacker News (front page)",
-   "category": "開発ニュース",
-   "title": "Microcontrôland: A fictional country simulated by 7 ESP32 microcontrollers",
-   "link": "https://www.microcontroland.org/en/projet.html",
-   "summary": "Article URL: https://www.microcontroland.org/en/projet.html Comments URL: https://news.ycombinator.com/item?id=50721509 Points: 116 # Comments: 29",
-   "published": "2026-12-01T21:47:47+00:00",
-   "fetched": "2026-12-02T17:14:13.236971+00:00"
-  },
-  {
-   "id": "77632998a21e4bd90fcbfe27887949522b01cca9",
-   "feed": "はてブ テクノロジー人気",
-   "category": "開発ニュース",
-   "title": "【特集】 壊れた27型液晶モニターを0円で処分、梱包は40Lゴミ袋2枚で済んだ",
-   "link": "https://pc.watch.impress.co.jp/docs/topic/feature/2160474.html",
-   "summary": "",
-   "published": "2026-12-01T21:14:40+00:00",
-   "fetched": "2026-12-02T17:14:13.236971+00:00"
-  },
-  {
-   "id": "cd6f1fb9a756cbef13674320021a98e0c2e5371a",
-   "feed": "Publickey",
-   "category": "開発ニュース",
-   "title": "［速報］AWS、独自開発のオープンウェイトモデル「Amazon Ergo」公開。ソフトウェア開発やAIエージェント向けに最適化された推論モデル",
-   "link": "https://www.publickey1.jp/blog/26/awsamazon_ergoai.html",
-   "summary": "Amazon Web Services（AWS）は、米ラスベガスで11月30日から年次イベント「AWS re:Invent 2026」を開催中です。 日本時間12月2日未明に開催されたCEOキーノートにおいて、ソフトウェア開発やAIエージェ...",
-   "published": "2026-12-01T20:43:56+00:00",
-   "fetched": "2026-12-02T17:14:13.236971+00:00"
-  },
-  {
-   "id": "ad4ef742ca3ee93e70e6dcc0ad35b5a9bea596f7",
-   "feed": "Hacker News (front page)",
-   "category": "開発ニュース",
-   "title": "Bacteria linked to inflammatory bowel disease identified with help from gamers",
-   "link": "https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers",
-   "summary": "https://2k.com/games/borderlands/news/borderlands-science/ Comments URL: https://news.ycombinator.com/item?id=50720734 Points: 350 # Comments: 115",
-   "published": "2026-12-01T20:39:45+00:00",
-   "fetched": "2026-12-02T17:14:13.236971+00:00"
-  },
-  {
-   "id": "b1a5053fedb924faa6b02e88e7ccdac04fccdc30",
-   "feed": "Publickey",
-   "category": "開発ニュース",
-   "title": "［速報］AWS、「DuckDB SQL」をAWS共通のデータ分析言語に採用。Amazon Athena、Amazon EMR、Amazon Redshiftが同じクエリ言語に",
-   "link": "https://www.publickey1.jp/blog/26/awsduckdb_sqlawsamazon_athenaamazon_emramazon_redshift.html",
-   "summary": "Amazon Web Services（AWS）は、米ラスベガスで11月30日から年次イベント「AWS re:Invent 2026」を開催中です。 日本時間12月2日未明に開催されたCEOキーノートにおいて、同社CEOのMatt Garm...",
-   "published": "2026-12-01T20:39:36+00:00",
-   "fetched": "2026-12-02T17:14:13.236971+00:00"
-  },
-  {
-   "id": "f94b2b21f52cadc180f29723642385c414180e8d",
-   "feed": "Publickey",
-   "category": "開発ニュース",
-   "title": "［速報］AWS、多数のDuckDBによる大規模分散処理を可能にする「DuckDB Scales」発表",
-   "link": "https://www.publickey1.jp/blog/26/awsduckdbduckdb_scales.html",
-   "summary": "Amazon Web Services（AWS）は、米ラスベガスで11月30日から年次イベント「AWS re:Invent 2026」を開催中です。 日本時間12月2日未明に開催されたCEOキーノートにおいて、AWS傘下のDuckLabs共...",
-   "published": "2026-12-01T20:36:35+00:00",
-   "fetched": "2026-12-02T17:14:13.236971+00:00"
-  },
-  {
-   "id": "a603c4b69b241f9b22e7eea49a33c61aaee64a98",
-   "feed": "BleepingComputer",
-   "category": "セキュリティ(海外)",
-   "title": "Fake 2FA and AI apps on Microsoft Store hide backdoors",
-   "link": "https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/",
-   "summary": "Fake Windows applications disguised as two-factor authentication tools and an AI image upscaler were available on the Microsoft Store between September and November. [...]",
-   "published": "2026-12-01T20:35:25+00:00",
-   "fetched": "2026-12-02T17:14:13.236971+00:00"
-  },
-  {
-   "id": "888d506aa4b9e25fac047a69bb407e9c78e0a61e",
-   "feed": "Chrome Releases",
-   "category": "ブラウザ・Web",
-   "title": "Chrome for Android Update",
-   "link": "http://chromereleases.googleblog.com/2026/12/chrome-for-android-update.html",
-   "summary": "Hi, everyone! We've just released Chrome 158 (158.0.8127.107) for Android. It'll become available on Google Play over the next few days. This release includes stability and performance improvements.…",
-   "published": "2026-12-01T20:15:49+00:00",
-   "fetched": "2026-12-02T17:14:13.236971+00:00"
-  },
-  {
-   "id": "f980036b809c624c05745e07a27801b7175d692d",
-   "feed": "Chrome Releases",
-   "category": "ブラウザ・Web",
-   "title": "Extended Stable Update for Desktop",
-   "link": "http://chromereleases.googleblog.com/2026/12/extended-stable-update-for-desktop.html",
-   "summary": "The Extended Stable channel has been updated to 156.0.8078.129 for Windows and Mac, which will roll out over the coming days/weeks. A full list of changes in this build is available in the Log . Secu…",
-   "published": "2026-12-01T20:13:53+00:00",
-   "fetched": "2026-12-02T17:14:13.236971+00:00"
-  },
-  {
-   "id": "845072d5982b1e5ecc1dc78ffdc241eaeca8eed5",
-   "feed": "Chrome Releases",
-   "category": "ブラウザ・Web",
-   "title": "Stable Channel Update for Desktop",
-   "link": "http://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html",
-   "summary": "The Stable channel has been updated to 158.0.8127.107/.108 for Windows and Mac and 158.0.8127.107 to Linux which will roll out over the coming days/weeks. A full list of changes in this build is avai…",
-   "published": "2026-12-01T20:13:50+00:00",
-   "fetched": "2026-12-02T17:14:13.236971+00:00"
-  },
-  {
-   "id": "1a5276229f80058a979a605fba87455b2cb3109a",
-   "feed": "BleepingComputer",
-   "category": "セキュリティ(海外)",
-   "title": "UK probes suspected AI-powered cyberattack on pensions department",
-   "link": "https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/",
-   "summary": "The Department for Work and Pensions (DWP) in the UK was compromised last week in a cyberattack that likely relied on artificial intelligence tools. [...]",
-   "published": "2026-12-01T19:59:41+00:00",
-   "fetched": "2026-12-02T17:14:13.236971+00:00"
-  },
-  {
-   "id": "27555a2f74e399056068dad668520b70ced05eff",
-   "feed": "Chrome Releases",
-   "category": "ブラウザ・Web",
-   "title": "Beta Channel Update for ChromeOS / ChromeOS Flex",
-   "link": "http://chromereleases.googleblog.com/2026/12/beta-channel-update-for-chromeos.html",
-   "summary": "The Beta channel is being updated to OS version 16883.23.0 (Browser version 159.0.8154.54) for most ChromeOS devices. If you find new issues, please let us know one of the following ways: File a bug…",
-   "published": "2026-12-01T19:44:01+00:00",
-   "fetched": "2026-12-02T17:14:13.236971+00:00"
-  },
-  {
-   "id": "d42389b7dd0e427ec226945bfed176eed581fa14",
-   "feed": "BleepingComputer",
-   "category": "セキュリティ(海外)",
-   "title": "Canada says AI-driven attack breached its export permit system",
-   "link": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/",
-   "summary": "Canada's federal government took its New Export Controls Online (NEXCOL) system offline after hackers breached it using AI-powered tools. [...]",
-   "published": "2026-12-01T18:07:57+00:00",
-   "fetched": "2026-12-02T17:14:13.236971+00:00"
-  },
-  {
-   "id": "5254fcf71553867ab14b54cc4eca1aa0fd242c56",
-   "feed": "BleepingComputer",
-   "category": "セキュリティ(海外)",
-   "title": "Anthropic cryptography disclosure draws backlash after RSA panic",
-   "link": "https://www.bleepingcomputer.com/news/security/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic/",
-   "summary": "Anthropic is facing criticism over how it handled its latest AI-assisted cryptography research after days of widespread speculation that a frontier AI model had cracked RSA-2048 encryption [...]",
-   "published": "2026-12-01T17:50:15+00:00",
-   "fetched": "2026-12-02T17:14:13.236971+00:00"
-  },
-  {
-   "id": "36c2066eae7b8cff4274bae809cd8d4f92d81bf0",
-   "feed": "The Hacker News",
-   "category": "セキュリティ(海外)",
-   "title": "WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread",
-   "link": "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html",
-   "summary": "Meta-owned WhatsApp on Monday urged Apple iOS users to update their devices to the latest version following the discovery of malware being used to infect vulnerable iPhones running older versions of…",
-   "published": "2026-12-01T16:50:26+00:00",
-   "fetched": "2026-12-02T17:14:13.236971+00:00"
-  },
-  {
-   "id": "7343e67e25338b4120bb8a790afe319c3f807f7e",
-   "feed": "The Hacker News",
-   "category": "セキュリティ(海外)",
-   "title": "Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot",
-   "link": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html",
-   "summary": "AI models at Google and Anthropic independently found a critical flaw in EDK II's network-boot code months before its October disclosure, the two companies said in accounts published last week and on…",
-   "published": "2026-12-01T16:31:45+00:00",
-   "fetched": "2026-12-02T17:14:13.236971+00:00"
-  },
-  {
-   "id": "8b96bb6dc6553aefb0d4d75a53f1b5ca0b3e7d5b",
-   "feed": "BleepingComputer",
-   "category": "セキュリティ(海外)",
-   "title": "Google lets users opt out of AI training on Search activity without disabling Search history",
-   "link": "https://www.bleepingcomputer.com/news/google/google-lets-users-opt-out-of-ai-training-on-search-activity-without-disabling-search-history/",
-   "summary": "Google is rolling out a new privacy setting that lets you stop your Search activity from being used to train its generative AI models without having to turn off Search history entirely. [...]",
-   "published": "2026-12-01T16:10:33+00:00",
-   "fetched": "2026-12-02T17:14:13.236971+00:00"
-  },
-  {
-   "id": "9bf22cfd7575f48907ee85721210614226ac7715",
-   "feed": "piyolog",
-   "category": "セキュリティ(国内)",
-   "title": "カゴヤ・ジャパンのデータセンター電源設備障害についてまとめてみた",
-   "link": "https://piyolog.hatenadiary.jp/entry/2026/12/02/010355",
-   "summary": "2026年11月28日、カゴヤ・ジャパンはデータセンターの電源設備に障害が発生し、一部サービスでサーバーに接続できない状態になっていると公表しました。ここでは関連する情報をまとめます。 電源設備の障害でサーバーに接続できない状態 2026年11月28日15時20分頃、カゴヤ・ジャパン株式会社のデータセンターで電源設備に障害が発生し、一部サービスでアクセスできない等の事象が起きた(出典: 1, 8…",
-   "published": "2026-12-01T16:03:55+00:00",
-   "fetched": "2026-12-02T17:14:13.236971+00:00"
-  },
-  {
-   "id": "3c4279d263c6f9d939ffad8348f3217774c274a7",
-   "feed": "The Hacker News",
-   "category": "セキュリティ(海外)",
-   "title": "Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers' API Keys",
-   "link": "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html",
-   "summary": "A flaw in Docker Sandboxes, which runs AI coding agents inside isolated virtual machines, meant a third-party agent kit could steal the API keys the product is designed to keep out of the agent's rea…",
-   "published": "2026-12-01T15:40:23+00:00",
-   "fetched": "2026-12-02T17:14:13.236971+00:00"
-  },
-  {
-   "id": "22681f46e42948cf836d64fa292a2b584cd20594",
-   "feed": "BleepingComputer",
-   "category": "セキュリティ(海外)",
-   "title": "Why the Service Desk Must Rethink Identity Verification",
-   "link": "https://www.bleepingcomputer.com/news/security/why-the-service-desk-must-rethink-identity-verification/",
-   "summary": "AI-powered voice cloning and deepfakes are making traditional identity verification methods increasingly unreliable for IT service desks. Specops Software explains how mandatory identity verification…",
-   "published": "2026-12-01T15:01:11+00:00",
-   "fetched": "2026-12-02T17:14:13.236971+00:00"
-  },
-  {
-   "id": "307b386876dbd6b3b095fb4b2a44a5c7d0e99975",
-   "feed": "Zenn トレンド",
-   "category": "開発ニュース",
-   "title": "無料のCloudflareでMinecraftサーバーを動かす",
-   "link": "https://zenn.dev/yadokani389/articles/workers-ws-minecraft-20261202",
-   "summary": "Cloudflare WorkersのFreeプランでMinecraft Javaサーバーを動かし、手元のブリッジ経由で接続できるようにしました。 CloudflareがRustの wasm32-unknown-emscripten ターゲットをWorkersで実験的にサポートしました。 発表記事の最後には、Rust製のMinecraft Javaサーバー「Pumpkin」をDurable Ob…",
-   "published": "2026-12-01T15:00:07+00:00",
-   "fetched": "2026-12-02T17:14:13.236971+00:00"
-  },
-  {
-   "id": "fac266d4bd3307037566d4964356f96b7a0947fa",
-   "feed": "Zenn トレンド",
-   "category": "開発ニュース",
-   "title": "踏み台 EC2 を使い捨てにしてメンテナンスを減らす",
-   "link": "https://zenn.dev/babyjob/articles/ephemeral-bastion-ec2",
-   "summary": "この記事は BABY JOB Advent Calendar 2026 の 2 日目の記事です。 踏み台 EC2 であっても、OS のセキュリティアップデートは欠かせません。昨今は脆弱性が公開されてから悪用されるまでの期間が短くなっており、これまで以上に早くアップデートすることが求められています。しかし、これを継続して実施するには、それなりの工数がかかります。 そこで今回は、踏み台 EC2 を使…",
-   "published": "2026-12-01T15:00:06+00:00",
-   "fetched": "2026-12-02T17:14:13.236971+00:00"
-  },
-  {
-   "id": "5b0a8462d3450b0def19d317e6ba56c04729f6d0",
-   "feed": "BleepingComputer",
-   "category": "セキュリティ(海外)",
-   "title": "Japan's largest power company JERA hacked, operations unaffected",
-   "link": "https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected/",
-   "summary": "JERA, Japan's largest power generation company, disclosed a data breach over the weekend after attackers breached its systems and stole data. [...]",
-   "published": "2026-12-01T14:18:36+00:00",
-   "fetched": "2026-12-02T17:14:13.236971+00:00"
-  },
-  {
-   "id": "183c85ea9a6280b3a654655014dc0b0087eae88e",
-   "feed": "はてブ テクノロジー人気",
-   "category": "開発ニュース",
-   "title": "軍事科学のハンドブック全50章をClaudeに読ませて、セキュリティ運用のスキル9本にしてみた - Qiita",
-   "link": "https://qiita.com/01rabbit/items/7f4f6e41d6f72eb910c8",
-   "summary": "Deleted articles cannot be recovered. Draft of this article would be also deleted. Are you sure you want to delete this article? Springer から 2026 年に Handbook of Military Sciences という本が出ています。全50章、オープン…",
-   "published": "2026-12-01T14:09:44+00:00",
-   "fetched": "2026-12-02T17:14:13.236971+00:00"
-  },
-  {
-   "id": "1a5a2d0378b322ce0344a62d2988c931a55a3fca",
-   "feed": "Security NEXT",
-   "category": "セキュリティ(国内)",
-   "title": "コミュニティサイトで登録情報の改ざんや情報流出 - ミツカン",
-   "link": "https://www.security-next.com/193576",
-   "summary": "Mizkanは、コミュニティサイト「ミツカン 365」において、登録情報の流出や改ざんが確認されたことを明らかにした。",
-   "published": "2026-12-01T13:59:44+00:00",
-   "fetched": "2026-12-02T17:14:13.236971+00:00"
-  },
-  {
-   "id": "df28adda2d626fc120c83e4510c9286d0bbb9232",
-   "feed": "Security NEXT",
-   "category": "セキュリティ(国内)",
-   "title": "個人情報を含む行政文書ファイルが所在不明 - 厚労省",
-   "link": "https://www.security-next.com/193571",
-   "summary": "厚生労働省は、研修に関する決裁文書が綴じられたファイルが所在不明となっていることを明らかにした。",
-   "published": "2026-12-01T13:35:57+00:00",
-   "fetched": "2026-12-02T17:14:13.236971+00:00"
-  },
-  {
-   "id": "0ce8ff4f0cc333f3677c3ef8184b770c3620a734",
-   "feed": "BleepingComputer",
-   "category": "セキュリティ(海外)",
-   "title": "CISA orders federal agencies to patch HFS servers by Thursday",
-   "link": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday/",
-   "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies on Monday to patch a critical Rejetto HFS (HTTP File Server) flaw that hackers are exploiting in the wild. […",
-   "published": "2026-12-01T13:08:08+00:00",
-   "fetched": "2026-12-02T17:14:13.236971+00:00"
-  },
-  {
-   "id": "3c4f943793a10d26fcf7f3c4562af8adc4f28fd5",
-   "feed": "The Hacker News",
-   "category": "セキュリティ(海外)",
-   "title": "Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures",
-   "link": "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html",
-   "summary": "Attackers have flooded Hugging Face and GitHub with thousands of fake game-cheat pages that steer users toward malware, and the one payload recovered so far is a Windows program built to steal browse…",
-   "published": "2026-12-01T12:36:27+00:00",
-   "fetched": "2026-12-02T17:14:13.236971+00:00"
-  },
-  {
-   "id": "e8df9cedd1cd6b9dc582ffaf0d4efd74d736e786",
-   "feed": "Security NEXT",
-   "category": "セキュリティ(国内)",
-   "title": "三井ショッピングパークアプリで会員情報が流出",
-   "link": "https://www.security-next.com/193159",
-   "summary": "三井不動産と三井不動産商業マネジメントは、両社が運営する三井ショッピングパークアプリにおいて、会員情報の一部が流出したことを明らかにした。",
-   "published": "2026-12-01T12:36:02+00:00",
-   "fetched": "2026-12-02T17:14:13.236971+00:00"
-  },
-  {
-   "id": "0d9ecf8a1d90a7878208fba0802e09e6bbb56ebd",
-   "feed": "Security NEXT",
-   "category": "セキュリティ(国内)",
-   "title": "サイバー攻撃で受講者の個人情報が流出 - NHK文化センター",
-   "link": "https://www.security-next.com/193565",
-   "summary": "NHK文化センターは、同社の講座受講者に関する個人情報が外部に流出したことを明らかにした。",
-   "published": "2026-12-01T12:26:50+00:00",
-   "fetched": "2026-12-02T17:14:13.236971+00:00"
-  },
-  {
-   "id": "57f0437d1a3f588391ec4abfca98b0aeee8282bf",
-   "feed": "CISA Advisories",
-   "category": "セキュリティ(海外)",
-   "title": "Nextgen Healthcare Mirth Connect",
-   "link": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-01",
-   "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to execute arbitrary scripts, obtain credentials, and impersonate a server, which would result in a man-in-t…",
-   "published": "2026-12-01T12:00:00+00:00",
-   "fetched": "2026-12-02T17:14:13.236971+00:00"
-  },
-  {
-   "id": "5cf5814d5458bf09d428ebf0cee48dc036175450",
-   "feed": "CISA Advisories",
-   "category": "セキュリティ(海外)",
-   "title": "OFFIS DCMTK (DICOM Toolkit)",
-   "link": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-02",
-   "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to make unauthorized changes, which would impact the integrity and availability of the product. The followin…",
-   "published": "2026-12-01T12:00:00+00:00",
-   "fetched": "2026-12-02T17:14:13.236971+00:00"
-  },
-  {
-   "id": "2915dfc98b7e2ac77a8020bcc3d139fdb71bd35b",
-   "feed": "CISA Advisories",
-   "category": "セキュリティ(海外)",
-   "title": "WAGO OS Linux",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-335-01",
-   "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow a low-privileged remote attacker to inject shell commands into routing parameters or to modify root-owned PROFIBUS param…",
-   "published": "2026-12-01T12:00:00+00:00",
-   "fetched": "2026-12-02T17:14:13.236971+00:00"
-  },
-  {
-   "id": "645a4b23921dc06d00ad2012efcc8ed6d8f625d2",
-   "feed": "BleepingComputer",
-   "category": "セキュリティ(海外)",
-   "title": "Microsoft rolls out Entra ID MFA checks to block automated fraud",
-   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-entra-id-gets-mfa-anti-bot-checks-to-block-automated-fraud/",
-   "summary": "Microsoft is rolling out new Entra ID defenses to block automated fraud targeting accounts that use telephony-based multifactor authentication (MFA). [...]",
-   "published": "2026-12-01T11:56:28+00:00",
-   "fetched": "2026-12-02T17:14:13.236971+00:00"
-  },
-  {
-   "id": "01d73eb4d5edd42294860ec992c23ca12eae8c5a",
-   "feed": "The Hacker News",
-   "category": "セキュリティ(海外)",
-   "title": "3 Winning Moves to Grow MSSP Profits and Keep SOC Costs Under Control",
-   "link": "https://thehackernews.com/2026/12/3-winning-moves-to-grow-mssp-profits.html",
-   "summary": "Growth is a double-edged sword in the MSSP business. Every new customer brings recurring revenue but also more alerts, investigations, reporting obligations, and operational expenses. Security leader…",
-   "published": "2026-12-01T11:33:30+00:00",
-   "fetched": "2026-12-02T17:14:13.236971+00:00"
-  },
-  {
-   "id": "6aaf67fad104abf0a2866a6fd9b7f0f4d3cf7526",
-   "feed": "The Hacker News",
-   "category": "セキュリティ(海外)",
-   "title": "ARTEX AI Hacking Tool Used by Cybercriminals Can Be Hacked by Its Own Targets",
-   "link": "https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html",
-   "summary": "ARTEX, the autonomous AI penetration-testing tool that criminals have used this year to break into banks and other organizations worldwide, can be compromised by the systems it is sent to attack. In…",
-   "published": "2026-12-01T10:23:27+00:00",
-   "fetched": "2026-12-02T17:14:13.236971+00:00"
-  },
-  {
-   "id": "3592bd50f839d959c6ed09c303fec4a2de98712a",
-   "feed": "Security NEXT",
-   "category": "セキュリティ(国内)",
-   "title": "患者情報含むバックアップHDDを紛失 - 佐久総合病院",
-   "link": "https://www.security-next.com/193454",
-   "summary": "佐久総合病院は、患者の個人情報が保存されたバックアップ用ハードディスクが所在不明になっていることを明らかにした。",
-   "published": "2026-12-01T10:00:00+00:00",
-   "fetched": "2026-12-02T17:14:13.236971+00:00"
-  },
-  {
-   "id": "0b2f50760854546972f771d255bf77cf24213180",
-   "feed": "The Hacker News",
-   "category": "セキュリティ(海外)",
-   "title": "New Protopterus Windows Spyware Found Targeting Families of Azerbaijani Political Prisoners",
-   "link": "https://thehackernews.com/2026/12/new-protopterus-windows-spyware-found.html",
-   "summary": "Members of Azerbaijani civil society have been the target of a campaign designed to deliver a previously undocumented Windows malware family called Protopterus. According to a joint investigation by…",
-   "published": "2026-12-01T09:37:01+00:00",
-   "fetched": "2026-12-02T17:14:13.236971+00:00"
-  },
-  {
-   "id": "940bbd47d75121e0a4429554b5c9b6692b5282e9",
-   "feed": "Zenn トレンド",
-   "category": "開発ニュース",
-   "title": "管理画面の Markdown プレビューを公開サイトと同じ見た目にする（iframe + createPortal）",
-   "link": "https://zenn.dev/my_vision/articles/b6a59833ef2356",
-   "summary": "弊社 MyVision では、コンサル転職希望者向けのMyVisionコンサルティング、IT エンジニア向けのテックゴーなど、複数の転職支援サービス（以下、ブランド）を提供しています。 ブランドごとに、デザインの異なるサイトを運営しています。記事ページも、それぞれのサイトのデザインで表示されます。 記事ページの例： これらの記事は、すべて社内向け管理画面（以下、管理画面）の CMS で管理してい…",
-   "published": "2026-12-01T09:30:02+00:00",
-   "fetched": "2026-12-02T17:14:13.236971+00:00"
-  },
-  {
-   "id": "f553de6fa04461f7261976d22678a069a386decb",
-   "feed": "Hacker News (front page)",
-   "category": "開発ニュース",
-   "title": "It seems a Gemini ban might not be limited to just Gemini",
-   "link": "https://flaviocopes.com/google-ai-account-bans/",
-   "summary": "Article URL: https://flaviocopes.com/google-ai-account-bans/ Comments URL: https://news.ycombinator.com/item?id=50712458 Points: 19 # Comments: 9",
-   "published": "2026-12-01T08:57:09+00:00",
-   "fetched": "2026-12-01T10:22:33.828468+00:00"
-  },
-  {
-   "id": "15364bf46142e33a69b6e979a39d0c8465eae182",
-   "feed": "Hacker News (front page)",
-   "category": "開発ニュース",
-   "title": "Hetzner Inference API",
-   "link": "https://www.hetzner.com/ai/inference-api/",
-   "summary": "Article URL: https://www.hetzner.com/ai/inference-api/ Comments URL: https://news.ycombinator.com/item?id=50712416 Points: 98 # Comments: 26",
-   "published": "2026-12-01T08:51:47+00:00",
-   "fetched": "2026-12-01T10:22:33.828468+00:00"
-  },
-  {
-   "id": "e30f53c26180ea17817c420d6eafe6d98ec90f3c",
-   "feed": "Hacker News (front page)",
-   "category": "開発ニュース",
-   "title": "Bob's Company",
-   "link": "https://lucumr.pocoo.org/2026/11/28/bob/",
-   "summary": "Article URL: https://lucumr.pocoo.org/2026/11/28/bob/ Comments URL: https://news.ycombinator.com/item?id=50712373 Points: 26 # Comments: 7",
-   "published": "2026-12-01T08:46:34+00:00",
-   "fetched": "2026-12-01T10:22:33.828468+00:00"
-  },
-  {
-   "id": "d270b704edc9d7e77985845e0b9a51143b947808",
-   "feed": "Hacker News (front page)",
-   "category": "開発ニュース",
-   "title": "C++ Needs to Catch Up, and Fast",
-   "link": "https://www.vinniefalco.com/p/c-needs-to-catch-up-and-fast",
-   "summary": "Article URL: https://www.vinniefalco.com/p/c-needs-to-catch-up-and-fast Comments URL: https://news.ycombinator.com/item?id=50712143 Points: 82 # Comments: 52",
-   "published": "2026-12-01T08:18:00+00:00",
-   "fetched": "2026-12-01T10:22:33.828468+00:00"
-  },
-  {
-   "id": "06c6bee183062693bf12350c4d1dffc63cca15cb",
-   "feed": "はてブ テクノロジー人気",
-   "category": "開発ニュース",
-   "title": "ソフトウェアファクトリーのセカンドシステム症候群 - ちなみに",
-   "link": "https://blog.nishimu.land/entry/2026/11/28/140708",
-   "summary": "最近、各社がかっこいいソフトウェアファクトリーを作っては見せてくれるのだけれど、ソフトウェアファクトリーを作ること自体が目的になっていないか、と思っています。 本来は SDLC（開発のプロセス）を見直そうという話だったはずなのに、いつの間にかソフトウェアファクトリーという製品を作る話に置き換わっている...",
-   "published": "2026-12-01T08:00:03+00:00",
-   "fetched": "2026-12-01T10:22:33.828468+00:00"
-  },
-  {
-   "id": "391e7fd2e235de0b3be5a446d3cf16a486710b20",
-   "feed": "はてブ テクノロジー人気",
-   "category": "開発ニュース",
-   "title": "A Better UTF-8 Automaton | orlp.net",
-   "link": "https://orlp.net/blog/utf8-dfa/",
-   "summary": "Without wasting your time, here it is: Any edge not shown goes to an error state. If you can start in ACC, follow the edges for each byte in your input and end up back in ACC, your string is valid UT…",
-   "published": "2026-12-01T07:55:16+00:00",
-   "fetched": "2026-12-01T10:22:33.828468+00:00"
-  },
-  {
-   "id": "d92c287d8344dbaf18164196a953b76888a42d42",
-   "feed": "はてブ テクノロジー人気",
-   "category": "開発ニュース",
-   "title": "［速報］AWS、数学的に厳密なデバッグを行える「Project C2」発表。AIエージェントに仕様とコードからLeanコードを生成させて論理的に検証",
-   "link": "https://www.publickey1.jp/blog/26/awsproject_c2ailean.html",
-   "summary": "［速報］AWS、数学的に厳密なデバッグを行える「Project C2」発表。AIエージェントに仕様とコードからLeanコードを生成させて論理的に検証 Amazon Web Servicesは、米ラスベガスで11月30日から開催中の年次イベント「AWS re:Invent 2026」で、AIエージェントと数学的な論理の検証を用いて、非常に稀にしか発生しないよう...",
-   "published": "2026-12-01T07:53:01+00:00",
-   "fetched": "2026-12-01T10:22:33.828468+00:00"
-  },
-  {
-   "id": "b9bd4054ed5898521d70476e26c9a36dcf85c370",
-   "feed": "はてブ テクノロジー人気",
-   "category": "開発ニュース",
-   "title": "Next.jsにおけるHonoを活用した認証設計に関する一考察 - プププなテクブ",
-   "link": "https://blog.inorinrinrin.com/entry/de67b683-84b5-a1dc-ed76-3b91a8cc4ef5",
-   "summary": "このエントリはHono Advent Calendar 2026 1日目の記事 です。 みなさんはNext.jsで認証の設計を考えたことがあるでしょうか？ 主語が大きいのでもう少し解像度を上げると、「認証された状態でしか特定のHTTPメソッドによるリクエストを許さない状態」を作る場合を想定しています。その場合、少なくとも以下の3つのパタ...",
-   "published": "2026-12-01T07:41:09+00:00",
-   "fetched": "2026-12-01T10:22:33.828468+00:00"
-  },
-  {
-   "id": "0d126f220352e4b4b0218288c4580540ca358733",
-   "feed": "The Hacker News",
-   "category": "セキュリティ(海外)",
-   "title": "USB2Shell Linux Kernel Flaw Lets Malicious USB Devices Gain Root Access Without Login",
-   "link": "https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html",
-   "summary": "A crafted USB device can make an unpatched Linux machine run an attacker's command as root, without anyone logging in, mounting a drive, or clicking anything, researchers at Drivesec showed yesterday…",
-   "published": "2026-12-01T07:38:25+00:00",
-   "fetched": "2026-12-01T10:22:33.828468+00:00"
-  },
-  {
-   "id": "1824fc6e1eb4013393690d59cf669328604c134b",
-   "feed": "はてブ テクノロジー人気",
-   "category": "開発ニュース",
-   "title": "AI時代のプロダクトセキュリティを、自ら設計する。 kickflowが1人目の専任セキュリティエンジニアに託す挑戦 | ハイクラス向けのIT転職サービスFindy – AI分析と人の両面からより良いマッチングへ",
-   "link": "https://findy-code.io/pick-up/interviews/kickflow-engineer02",
-   "summary": "ソフトウェアエンジニア・エンジニアリングマネージャーとして複数のメガベンチャーやスタートアップにて、Webアプリケーション・モバイルアプリの開発やエンジニア組織のマネジメントに従事。2020年2月に株式会社kickflowを共同創業。デザイナーやプロダクトマネジメント組織の立ち上げや全体のマネジメントを担当。 エ...",
-   "published": "2026-12-01T07:33:43+00:00",
-   "fetched": "2026-12-01T10:22:33.828468+00:00"
-  },
-  {
-   "id": "b54a7ac5548b058e0e5eb0250517f45593a2dbc4",
-   "feed": "BleepingComputer",
-   "category": "セキュリティ(海外)",
-   "title": "Xerox replacing UK printer QR labels after old domain serves porn",
-   "link": "https://www.bleepingcomputer.com/news/security/xerox-replacing-uk-printer-qr-labels-after-old-domain-serves-porn/",
-   "summary": "Xerox is replacing printer service labels in the UK after QR codes linked to an expired legacy domain now displaying adult content. The company says certain devices are affected and is advising custo…",
-   "published": "2026-12-01T07:00:00+00:00",
-   "fetched": "2026-12-01T10:22:33.828468+00:00"
-  },
-  {
-   "id": "6f6a9b1bec4c0d8df7394dcae66f9eb603fe2af1",
-   "feed": "The Hacker News",
-   "category": "セキュリティ(海外)",
-   "title": "Hackers Breach Canada's Military Export Permit System in Suspected AI-Assisted Attack",
-   "link": "https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html",
-   "summary": "A breach of Canada's online system for military and strategic export permits was uncovered last Wednesday, during weeks of unauthorized activity on federal networks that the government suspects invol…",
-   "published": "2026-12-01T06:26:48+00:00",
-   "fetched": "2026-12-01T10:22:33.828468+00:00"
-  },
-  {
-   "id": "63b2ad3379edf7cfdad75dde345d6c09fac56666",
-   "feed": "Security NEXT",
-   "category": "セキュリティ(国内)",
-   "title": "「Movable Type」に深刻な脆弱性 - すでに攻撃も",
-   "link": "https://www.security-next.com/193580",
-   "summary": "シックス・アパートが提供するコンテンツマネジメントシステムの「Movable Type」に深刻な脆弱性が明らかとなった。すでに脆弱性を悪用した攻撃が観測されている。",
-   "published": "2026-12-01T06:20:34+00:00",
-   "fetched": "2026-12-01T10:22:33.828468+00:00"
-  },
-  {
-   "id": "c70cd6e7c3a6b696ba1a5d2ab7a9ee9971bbaabf",
-   "feed": "The Hacker News",
-   "category": "セキュリティ(海外)",
-   "title": "Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution",
-   "link": "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html",
-   "summary": "Threat actors are actively exploiting a newly patched critical security flaw in the WP Rocket caching plugin for WordPress. The vulnerability, tracked as CVE-2026-125812, is rated 9.8 on the CVSS sco…",
-   "published": "2026-12-01T06:20:22+00:00",
-   "fetched": "2026-12-01T10:22:33.828468+00:00"
-  },
-  {
-   "id": "234c9e9f0023952e1930bb84098d5e92fd1a4598",
-   "feed": "はてブ テクノロジー人気",
-   "category": "開発ニュース",
-   "title": "青空文庫ビューアー（Windows・Mac）｜hamp Novel Viewer",
-   "link": "https://hamp.ai/about/novel-viewer",
-   "summary": "青空文庫の作品を検索し、縦書きで読めるWindows・Mac向け無料ビューアー。ルビの表示や、ブックマークした作品のオフライン読書に対応します。",
-   "published": "2026-12-01T06:14:47+00:00",
-   "fetched": "2026-12-01T10:22:33.828468+00:00"
-  },
-  {
-   "id": "7cbec14f179d59180bbfe409e789ab09a3c151d7",
-   "feed": "Publickey",
-   "category": "開発ニュース",
-   "title": "［速報］AWS、数学的に厳密なデバッグを行える「Project C2」発表。AIエージェントに仕様とコードからLeanコードを生成させて論理的に検証",
-   "link": "https://www.publickey1.jp/blog/26/awsproject_c2ailean.html",
-   "summary": "Amazon Web Servicesは、米ラスベガスで11月30日から開催中の年次イベント「AWS re:Invent 2026」で、AIエージェントと数学的な論理の検証を用いて、非常に稀にしか発生しないようなバグであっても発見し修正する...",
-   "published": "2026-12-01T06:09:38+00:00",
-   "fetched": "2026-12-01T10:22:33.828468+00:00"
-  },
-  {
-   "id": "cff8a748d0427fe0c5d9586e9cc3fc061693fe91",
-   "feed": "Zenn トレンド",
-   "category": "開発ニュース",
-   "title": "【Claude Code パフォーマンス向上】キーワード→ファイルパスマップを配置したら、ファイル特定が約25秒→約8秒に短縮した",
-   "link": "https://zenn.dev/happy_elements/articles/ba33693ccc1228",
-   "summary": "Claude Code が作業する様子を見ていると、目的のファイルにたどり着くまでに結構時間を使っているように感じました。 そこで、.claude/rules/ にキーワード→ファイルパスマップを置き、マップあり・なしで計測しました。マップは、機能を呼ぶ言葉とファイルの場所を並べた Markdown の表です。 設計書から名前の推測しにくい機能では、マップなしでファイルの特定にツール呼び出し 7…",
-   "published": "2026-12-01T05:59:46+00:00",
-   "fetched": "2026-12-02T17:14:13.236971+00:00"
-  },
-  {
-   "id": "ce6c63dbc4fb99ec0d9709122ebb04cbe84fc62a",
-   "feed": "The Hacker News",
-   "category": "セキュリティ(海外)",
-   "title": "Google to Let Users Stop AI Training on Their Data Without Losing Search History",
-   "link": "https://thehackernews.com/2026/12/google-to-let-users-stop-ai-training-on.html",
-   "summary": "Google on Monday said it's introducing a new granular setting that gives users more control of their data, allowing them to opt out of their data being used to train artificial intelligence (AI) mode…",
-   "published": "2026-12-01T05:27:31+00:00",
-   "fetched": "2026-12-01T10:22:33.828468+00:00"
-  },
-  {
-   "id": "7bd50224bb341cad464404fca62d334de532bc86",
-   "feed": "はてブ テクノロジー人気",
-   "category": "開発ニュース",
-   "title": "RSA-2048がAIで破られたとする噂についてまとめてみた - piyolog",
-   "link": "https://piyolog.hatenadiary.jp/entry/2026/12/01/141605",
-   "summary": "2026年11月30日、ドイツ連邦情報セキュリティ庁(BSI)がRSA-2048が破られたとする主張の精査を表明しました。主張はAI研究所の1つが破ったとして11月下旬にX上で広まった噂とみられ、piyokangoはこれまでのところRSA-2048を破ったとする公表や証拠を確認していません。また同時期にAnthropicが公開した論文はRSAではなく...",
-   "published": "2026-12-01T05:16:35+00:00",
-   "fetched": "2026-12-01T10:22:33.828468+00:00"
-  },
-  {
-   "id": "a13bae1bfe71cfc532acd09fd5e571914066357e",
-   "feed": "piyolog",
-   "category": "セキュリティ(国内)",
-   "title": "RSA-2048がAIで破られたとする噂についてまとめてみた",
-   "link": "https://piyolog.hatenadiary.jp/entry/2026/12/01/141605",
-   "summary": "2026年11月30日、ドイツ連邦情報セキュリティ庁(BSI)がRSA-2048が破られたとする主張の精査を表明しました。主張はAI研究所の1つが破ったとして11月下旬にX上で広まった噂とみられ、piyokangoはこれまでのところRSA-2048を破ったとする公表や証拠を確認していません。また同時期にAnthropicが公開した論文はRSAではなく、耐量子暗号の主要な方式の基盤である格子暗号を…",
-   "published": "2026-12-01T05:16:05+00:00",
-   "fetched": "2026-12-01T10:22:33.828468+00:00"
-  },
-  {
-   "id": "01f6822eb34b09776aae7cd547167712e9dcba4b",
-   "feed": "JVN 脆弱性対策情報",
-   "category": "セキュリティ(国内)",
-   "title": "Apache Struts 2における複数の脆弱性（2026年11月）",
-   "link": "https://jvn.jp/vu/JVNVU91472227/",
-   "summary": "The Apache Software Foundationから、Apache Struts 2の9件の脆弱性に対してアドバイザリが公開されました。",
-   "published": "2026-12-01T05:15:00+00:00",
-   "fetched": "2026-12-01T10:22:33.828468+00:00"
-  },
-  {
-   "id": "224429cbb8286a14008ac6268cfc89db27b72256",
-   "feed": "The Hacker News",
-   "category": "セキュリティ(海外)",
-   "title": "Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws",
-   "link": "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html",
-   "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added two security flaws impacting Rejetto HTTP File Server (HFS) and TYPO3 to its Known Exploited Vulnerabilities (KEV) cat…",
-   "published": "2026-12-01T05:10:24+00:00",
-   "fetched": "2026-12-01T10:22:33.828468+00:00"
-  },
-  {
-   "id": "f10c09032f77eacf5eb900a456ae27810db9f511",
-   "feed": "Zenn トレンド",
-   "category": "開発ニュース",
-   "title": "3D Gaussian Splatting の学習アルゴリズムを理解する",
-   "link": "https://zenn.dev/abist_inno/articles/f37b3e90678e05",
-   "summary": "今回、Rust と wgpu を使用して、複数の撮影画像から 3DGS データを生成するアプリケーションを開発しました。 以前の記事3D Gaussian Splatting ビューワを作るでは、学習済みの Gaussian を読み込み、描画するまでの仕組みを解説しました。 この記事では、今回開発したアプリケーションをもとに、3D Gaussian Splatting（3DGS）の学習アルゴリズ…",
-   "published": "2026-12-01T04:44:01+00:00",
-   "fetched": "2026-12-01T10:22:33.828468+00:00"
-  },
-  {
-   "id": "c4efedfc3b82125b7111010f7a299d9d846858f5",
-   "feed": "はてブ テクノロジー人気",
-   "category": "開発ニュース",
-   "title": "マルチプロダクト SaaS における認証基盤の立ち上げ 〜人と AI エージェントが混在する環境で基盤が担う責務〜",
-   "link": "https://speakerdeck.com/dada4386/loglass-multi-product-auth-platform-ai-agent",
-   "summary": "2026年11月30日「マルチプロダクト基盤の立ち上げとどう向き合ってきたか」での登壇資料です。 https://loglass-tech.connpass.com/event/408330/participation/ ログラスでは、事業を広げるためにプロダクトを増やし続けています。 プロダ…",
-   "published": "2026-12-01T04:36:02+00:00",
-   "fetched": "2026-12-01T10:22:33.828468+00:00"
-  },
-  {
-   "id": "395babe8024d464436802281308bf249b5dd9fd1",
-   "feed": "JPCERT/CC",
-   "category": "セキュリティ(国内)",
-   "title": "注意喚起: Movable TypeにおけるOSコマンドインジェクションの脆弱性（CVE-2026-125615）に関する注意喚起 (公開)",
-   "link": "https://www.jpcert.or.jp/at/2026/at260036.html",
-   "summary": "",
-   "published": "2026-12-01T04:20:00+00:00",
-   "fetched": "2026-12-01T10:22:33.828468+00:00"
-  },
-  {
-   "id": "c39144a3af9efbfd2193d98d09ddff7c4529d07a",
-   "feed": "はてブ テクノロジー人気",
-   "category": "開発ニュース",
-   "title": "正確すぎて正しくない ― 完璧なレトロゲームエミュレーターが作れない理由 - iimon TECH BLOG",
-   "link": "https://tech.iimon.co.jp/entry/2026/12/01",
-   "summary": "はじめに はじめまして。iimonでエンジニアをしているチャンドラーです！今年入社しました！今日は、iimon Advent Calendar 2026 1日目の記事となります！ ここ5年ほど、趣味でいろいろなレトロゲーム機のエミュレーターを一人で作っています。今取り組んでいるのはスーパーファミコン（海外での名称はSNES。以下SNES）...",
-   "published": "2026-12-01T03:52:35+00:00",
-   "fetched": "2026-12-01T10:22:33.828468+00:00"
-  },
-  {
-   "id": "f07dbd61d6e75549dd1f1155d1c8960c71137b0f",
-   "feed": "はてブ テクノロジー人気",
-   "category": "開発ニュース",
-   "title": "ESP32-S3をeSIMにするファームウェア「esp32-euicc」 - FabScene（ファブシーン）",
-   "link": "https://fabscene.com/new/make/esp32-euicc-esp32-s3-esim-firmware/",
-   "summary": "スマートフォンのeSIMは端末に組み込まれた専用のチップ（eUICC）に、通信事業者の契約情報（プロファイル）を書き込んで使う。eUICCの働きをESP32-S3で再現したファームウェアが、「esp32-euicc」としてGitHubで公開された。作ったのは、GitHubのプロフィールで中国・重慶大学の博士課程の学生とするYangyu Chen氏だ。 ...",
-   "published": "2026-12-01T03:19:18+00:00",
-   "fetched": "2026-12-01T10:22:33.828468+00:00"
-  },
-  {
-   "id": "9417bfe1d08aace8c7916e9af5828b8665d2a6ee",
-   "feed": "はてブ テクノロジー人気",
-   "category": "開発ニュース",
-   "title": "たった2万円で10年脳が若返った？自宅で完結！遺伝子検査×AI＝自分専用サプリメント設計を作る全手順｜木谷 一登／Kitani Kazuto",
-   "link": "https://note.com/kitaniwine/n/ne4885124453c",
-   "summary": "※本記事にはアフィリエイトリンク（PR）が含まれます。 ※本記事は個人の実践記録であり、医療アドバイスではありません。疾患のある方、服薬中の方は、サプリメントの導入前に医師・薬剤師にご相談ください。 人生で最も劇的だった体質改善はまさかのサプリメント服用でした。本記事では、私の人生を最も変えた（しかも...",
-   "published": "2026-12-01T03:11:46+00:00",
-   "fetched": "2026-12-01T10:22:33.828468+00:00"
-  },
-  {
-   "id": "08d8d605c3c65f3649d5f640f641decbddfd3400",
-   "feed": "Hacker News (front page)",
-   "category": "開発ニュース",
-   "title": "Cloudflare Clairic System One Extraction Models Are Now Open-Weight",
-   "link": "https://blog.cloudflare.com/open-clairic/",
-   "summary": "Article URL: https://blog.cloudflare.com/open-clairic/ Comments URL: https://news.ycombinator.com/item?id=50710269 Points: 160 # Comments: 34",
-   "published": "2026-12-01T03:08:58+00:00",
-   "fetched": "2026-12-01T10:22:33.828468+00:00"
-  },
-  {
-   "id": "74b8646a6f0a6f0998c5a68481dac6e9c073f872",
-   "feed": "Zenn トレンド",
-   "category": "開発ニュース",
-   "title": "Android エミュレータの「3D の部屋」の壁にバーコードを貼って、AI にスキャン画面を動作確認させる",
-   "link": "https://zenn.dev/zaico/articles/f5eb7e8eb07909",
-   "summary": "この記事は2026 ZAICO アドベントカレンダーの1日目の記事です！ Androidエンジニアにはお馴染みの「3D の部屋」 私たちのチームでは、Claude Code に実装だけでなく動作確認もさせています。AI が iOS シミュレータや Android エミュレータを操作して画面を確かめ、スクリーンショットの一覧画像を作って PR に貼るところまでを自動で行っています。 ただ、これまで…",
-   "published": "2026-12-01T03:00:06+00:00",
-   "fetched": "2026-12-01T10:22:33.828468+00:00"
-  },
-  {
-   "id": "b2e3ed95afdd92bca2e6da51dfc8d613afdc35e3",
-   "feed": "Zenn トレンド",
-   "category": "開発ニュース",
-   "title": "Web 標準動向 2026年11月版",
-   "link": "https://zenn.dev/cybozu_frontend/articles/web_standards_trends_202611",
-   "summary": "こんにちは！ サイボウズ株式会社 デザインテクノロジストの saku (@sakupi01) です。 サイボウズは 2025 年 4 月より、W3C のメンバーに加入しました。 標準化プロセスに関わることができるようになるための最初の一歩として、フロントエンドエンジニアの一部のメンバーは積極的に Web 標準のキャッチアップを行っています。 そこで、毎月メンバーが興味を持った Web 標準に関す…",
-   "published": "2026-12-01T03:00:05+00:00",
-   "fetched": "2026-12-01T10:22:33.828468+00:00"
-  },
-  {
-   "id": "a9baff9277edcdde531a413d5293103ae6cb261c",
-   "feed": "JVN 脆弱性対策情報",
-   "category": "セキュリティ(国内)",
-   "title": "Movable TypeにおけるOSコマンドインジェクションの脆弱性",
-   "link": "https://jvn.jp/jp/JVN73624238/",
-   "summary": "シックス・アパート株式会社が提供するMovable Typeには、OSコマンドインジェクションの脆弱性が存在します。",
-   "published": "2026-12-01T03:00:00+00:00",
-   "fetched": "2026-12-01T10:22:33.828468+00:00"
-  },
-  {
-   "id": "f3e92b4aa7aed20c68174ba879d15ac3e980c94e",
-   "feed": "Hacker News (front page)",
-   "category": "開発ニュース",
-   "title": "Cause of FAA systems failure that grounded flights nationwide identified",
-   "link": "https://www.local3news.com/regional-national/cause-of-faa-systems-failure-that-grounded-flights-nationwide-identified-contractor-says/article_194bc6e5-67cd-57e0-9cf9-ee66f381e067.html",
-   "summary": "Article URL: https://www.local3news.com/regional-national/cause-of-faa-systems-failure-that-grounded-flights-nationwide-identified-contractor-says/article_194bc6e5-67cd-57e0-9cf9-ee66f381e067.html Co…",
-   "published": "2026-12-01T02:45:29+00:00",
-   "fetched": "2026-12-01T10:22:33.828468+00:00"
-  },
-  {
-   "id": "f3cb8ad2dd379caf7d1590c81167e1202d1e25bb",
-   "feed": "はてブ テクノロジー人気",
-   "category": "開発ニュース",
-   "title": "「ロリポップ!」漏えい、なぜパスワードを平文保存？ GMOペパボに聞いてみたけれど……",
-   "link": "https://www.itmedia.co.jp/news/article/2612/01/2000003585/",
-   "summary": "GMOペパボのレンタルサーバ「ロリポップ！レンタルサーバー」と関連サービスへの不正アクセスで、平文で保存されていたパスワード計11万8100件が漏えいしたことについて、SNSでは「なぜ平文で保存していたのか」「2026年にあり得ない実装」といった声が出ている。 ITmedia NEWSは同社に対して、平文保存の理由を取材した...",
-   "published": "2026-12-01T02:35:37+00:00",
-   "fetched": "2026-12-01T10:22:33.828468+00:00"
-  },
-  {
-   "id": "835c0555449fd21ee7a651b6dff94ade8da1d2da",
-   "feed": "The Hacker News",
-   "category": "セキュリティ(海外)",
-   "title": "Claude AI Finds Quantum Attack on ML-KEM and ML-DSA Math, but It Is Far From Practical",
-   "link": "https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html",
-   "summary": "A quantum algorithm found by Anthropic's unreleased Claude models can, in theory, solve some of the math problems behind ML-KEM and ML-DSA faster than any previously known method as key sizes grow, t…",
-   "published": "2026-12-01T02:29:47+00:00",
-   "fetched": "2026-12-01T10:22:33.828468+00:00"
-  },
-  {
-   "id": "2fa6128f3a8cc44a79e755d242b21542c9cad368",
-   "feed": "はてブ テクノロジー人気",
-   "category": "開発ニュース",
-   "title": "SES「エンジニアのミカタ」自己破産へ Xで「経歴詐称」告発後、約2カ月で破綻",
-   "link": "https://www.itmedia.co.jp/news/article/2612/01/2000003584/",
-   "summary": "同社はITエンジニアを顧客企業に常駐させるSES業者。「ITエンジニアの生涯所得を1億円UPさせる」「エンジニアへの還元率83％」を掲げ、エンジニアへの高還元を売りにしていた。 今年9月末、派遣エンジニアの経歴詐称疑惑をSNSで告発された。10月、田代代表が自身のXで、一部のエンジニアの経歴に事実と異なる記載があっ...",
-   "published": "2026-12-01T02:16:16+00:00",
-   "fetched": "2026-12-01T10:22:33.828468+00:00"
   }
  ]
 }
